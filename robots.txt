@@ -1,0 +1,6 @@
+# Casa Bellota — robots.txt (punto 9)
+# Al publicar en el dominio real, reemplaza casabellota.mx por el definitivo.
+User-agent: *
+Allow: /
+
+Sitemap: https://casabellota.mx/sitemap.xml

@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Bellota · Jamonería ibérica y cocina española</title>
+<meta name="claude:search" content="Propuesta de sitio web (no oficial) para Casa Bellota, un restaurante español de tradición reinventada: jamón ibérico de bellota recién cortado, tapas, paella, pulpo, cócteles de autor. Diseño claro y elegante en tonos crema, vino y oro, tipografía fina serif, carta interactiva con filtros y precios en pesos, galería de platillos y reservas 24/7 por WhatsApp. Calificación 4.4★ en OpenTable, en San Pedro Garza García (Arboleda, N.L.). Incluye asistente virtual tipo concierge. Mockup de presentación con fotos y menú reales.">
+<!-- SEO / buscadores (punto 6) -->
+<meta name="description" content="Jamonería ibérica y cocina española en San Pedro Garza García (Parque Arboleda). Jamón ibérico de bellota cortado a cuchillo, tapas, paella, pulpo y +20 cócteles de autor. Reserva 24/7 por WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Casa Bellota">
+<meta name="theme-color" content="#7b2d3a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<!-- Dominio de ejemplo: reemplaza casabellota.mx por el dominio real al publicarla -->
+<link rel="canonical" href="https://manuelrodrigueeduardo-droid.github.io/casa-bellota/">
+<!-- Favicon (punto 8) -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<!-- Imagen al compartir en redes · Open Graph / Twitter (punto 7) -->
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:site_name" content="Casa Bellota">
+<meta property="og:title" content="Casa Bellota · Jamón ibérico y cocina española">
+<meta property="og:description" content="Jamón ibérico de bellota cortado a cuchillo, tapas, paella y +20 cócteles de autor en San Pedro Garza García. Reserva 24/7 por WhatsApp.">
+<meta property="og:image" content="https://manuelrodrigueeduardo-droid.github.io/casa-bellota/fotos/hero.jpg">
+<meta property="og:image:alt" content="Jamón ibérico de bellota cortado a cuchillo">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://manuelrodrigueeduardo-droid.github.io/casa-bellota/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Casa Bellota · Jamón ibérico y cocina española">
+<meta name="twitter:description" content="Jamón ibérico de bellota cortado a cuchillo, tapas, paella y +20 cócteles de autor en San Pedro Garza García.">
+<meta name="twitter:image" content="https://manuelrodrigueeduardo-droid.github.io/casa-bellota/fotos/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="fotos/hero.webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Modo claro/oscuro (punto 21): se aplica antes de pintar para evitar parpadeo -->
+<script>(function(){try{var t=localStorage.getItem('cb-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<!-- Abrir siempre desde arriba: no restaurar el scroll anterior del visor -->
+<script>try{if('scrollRestoration'in history)history.scrollRestoration='manual';}catch(e){}</script>
+<style>
+  /* Casa Bellota — propuesta clara y elegante. Crema, vino y oro; serif fina Cormorant.
+     Layout: hero editorial, franja de datos, carta interactiva, escena, galería, reservas 24/7. */
+  :root{
+    --bg:#f6f1e7; --bg-2:#f0e8da; --surface:#fbf7ef; --surface-2:#ffffff;
+    --line:#e4d9c6; --line-2:#d6c8b0;
+    --ink:#241e1b; --body:#3b332c; --muted:#5f554b; --faint:#6f6456;
+    --accent:#7b2d3a; --accent-2:#9a3540; --gold:#7f5c1a; --on-accent:#f8f3ea;
+    --good:#2f7d4f;
+    --sans:"Jost",ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --maxw:1200px;
+    --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E");
+    --shadow:0 40px 80px -50px rgba(60,35,18,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{margin:0}
+  body{background:var(--bg); color:var(--body); font-family:var(--sans); font-weight:400; font-size:16.5px; line-height:1.72; color-scheme:light; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+  ::selection{background:var(--accent); color:var(--on-accent)}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--serif); font-weight:500; text-wrap:balance; letter-spacing:0; margin:0; line-height:1.04; color:var(--ink)}
+  p{margin:0}
+  img{max-width:100%; display:block}
+  .wrap{max-width:var(--maxw); margin-inline:auto; padding-inline:clamp(20px,5vw,52px)}
+  .eyebrow{font-family:var(--sans); font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; font-weight:500; color:var(--accent); display:inline-flex; align-items:center; gap:.85em}
+  .eyebrow::before{content:""; width:30px; height:1px; background:currentColor; display:inline-block; opacity:.7}
+  .tnum{font-variant-numeric:tabular-nums}
+  .ornament{display:flex; align-items:center; gap:1rem; color:var(--gold); margin:1.3rem 0}
+  .ornament::before,.ornament::after{content:""; height:1px; background:linear-gradient(90deg,transparent,var(--line-2)); flex:1}
+  .ornament.left::before{display:none}
+  .ornament b{font-size:.7rem; letter-spacing:.2em}
+
+  .btn{display:inline-flex; align-items:center; gap:.6em; font-family:var(--sans); font-size:.76rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase; padding:1.05em 1.9em; border-radius:2px; border:1px solid var(--accent); cursor:pointer; background:var(--accent); color:var(--on-accent); text-decoration:none; line-height:1; transition:background .2s, color .2s, transform .14s}
+  .btn:hover{background:var(--accent-2); border-color:var(--accent-2)}
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:transparent; color:var(--accent); border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+  .btn.ghost:hover{background:color-mix(in srgb,var(--accent) 7%,transparent); border-color:var(--accent); color:var(--accent)}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+
+  .acorn{display:block; color:var(--accent)}
+  .slot{position:relative; overflow:hidden; background:linear-gradient(135deg,#efe6d4,#e3d6bf 70%); isolation:isolate}
+  .slot img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0}
+  .slot::after{content:""; position:absolute; inset:0; background-image:var(--grain); opacity:.06; mix-blend-mode:multiply; z-index:1; pointer-events:none}
+  .framed{border:1px solid var(--line-2); border-radius:5px; box-shadow:var(--shadow)}
+
+  header.nav{position:fixed; inset:0 0 auto 0; z-index:60; transition:background .35s, border-color .35s, backdrop-filter .35s; border-bottom:1px solid transparent}
+  header.nav[data-stuck="1"]{background:color-mix(in srgb,var(--bg) 86%,transparent); backdrop-filter:saturate(1.2) blur(14px); border-color:var(--line)}
+  .nav-in{display:flex; align-items:center; gap:1.4rem; height:78px}
+  .brand{display:flex; align-items:center; gap:.7rem; text-decoration:none; color:var(--ink)}
+  .brand .mark{display:grid; place-items:center}
+  .brand .word{font-family:var(--serif); font-weight:600; font-size:1.42rem; letter-spacing:.015em; line-height:1}
+  .brand .word small{display:block; font-family:var(--sans); font-weight:500; font-size:.52rem; letter-spacing:.34em; text-transform:uppercase; color:var(--muted); margin-top:.28em}
+  nav.links{display:flex; gap:1.8rem; margin-left:auto; font-family:var(--sans); font-size:.82rem; font-weight:500; letter-spacing:.06em; text-transform:uppercase}
+  nav.links a{text-decoration:none; color:var(--muted); transition:color .18s; position:relative}
+  nav.links a:hover{color:var(--accent)}
+  .nav-cta{margin-left:auto}
+  nav.links + .nav-cta{margin-left:1.8rem}
+  @media (max-width:880px){ nav.links{display:none} .nav-cta{margin-left:auto} }
+
+  /* HERO editorial */
+  .hero{padding:clamp(130px,16vw,170px) 0 clamp(56px,7vw,96px); position:relative; overflow:hidden}
+  .hero-grid{display:grid; grid-template-columns:1.03fr .97fr; gap:clamp(34px,5vw,80px); align-items:center}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:38px} }
+  .status{display:inline-flex; align-items:center; gap:.55rem; font-family:var(--sans); font-size:.76rem; font-weight:500; letter-spacing:.04em; background:var(--surface); border:1px solid var(--line-2); padding:.42rem .9rem; border-radius:2px; color:var(--muted)}
+  .status .led{width:.55rem; height:.55rem; border-radius:999px; background:var(--faint)}
+  .status[data-open="1"] .led{background:var(--good); box-shadow:0 0 0 4px color-mix(in srgb,var(--good) 20%,transparent); animation:pulse 2.4s ease-in-out infinite}
+  .status[data-open="1"]{color:var(--ink)}
+  .status[data-open="0"] .led{background:var(--accent)}
+  @keyframes pulse{50%{box-shadow:0 0 0 7px transparent}}
+  .hero-eyebrow{margin:1.5rem 0 1rem}
+  h1.title{font-weight:500; font-size:clamp(3.1rem,8.6vw,6.6rem); line-height:.96; letter-spacing:-.005em}
+  h1.title .l1{display:block}
+  h1.title .l2{display:block; font-weight:400}
+  h1.title em{font-style:italic; font-weight:500; color:var(--accent)}
+  .lede{font-family:var(--serif); font-style:italic; font-weight:400; font-size:clamp(1.25rem,2.6vw,1.65rem); color:var(--muted); max-width:40ch; line-height:1.5; margin-top:.2rem}
+  .hero-cta{display:flex; flex-wrap:wrap; gap:1rem; margin-top:2.4rem; align-items:center}
+  .hero-figure{position:relative}
+  /* La foto se funde con el fondo (sin recuadro): máscara radial que desvanece los bordes */
+  .hero-figure .frame{position:relative; aspect-ratio:4/5; overflow:hidden; border:0; border-radius:0; box-shadow:none; background:transparent;
+    -webkit-mask-image:radial-gradient(84% 82% at 56% 49%, #000 56%, rgba(0,0,0,.72) 84%, transparent 116%);
+            mask-image:radial-gradient(84% 82% at 56% 49%, #000 56%, rgba(0,0,0,.72) 84%, transparent 116%)}
+  .hero-figure .frame::after{display:none}
+  .hero-figure .frame img{width:100%; height:100%; object-fit:cover}
+
+  section{padding:clamp(70px,9vw,124px) 0; position:relative}
+  .sec-head{margin-bottom:clamp(2.2rem,5vw,3.6rem); max-width:62ch}
+  .sec-head h2{font-size:clamp(2.3rem,6vw,4.2rem); margin-top:.6rem; font-weight:500}
+
+  html.anim .rv{opacity:0; transform:translateY(26px); will-change:opacity,transform}
+  html.anim .rv.in{opacity:1; transform:none; transition:opacity .85s ease, transform .9s cubic-bezier(.2,.7,.2,1)}
+
+  .split{display:grid; grid-template-columns:1fr 1fr; gap:clamp(30px,5vw,74px); align-items:center}
+  @media (max-width:880px){ .split{grid-template-columns:1fr} }
+  .media{border-radius:5px; aspect-ratio:4/5}
+  .media.wide{aspect-ratio:16/11}
+  .lead-p{font-family:var(--serif); font-size:clamp(1.3rem,2.7vw,1.75rem); font-weight:400; line-height:1.4; margin-bottom:1.2rem; color:var(--ink)}
+  .muted{color:var(--muted)}
+
+  /* Franja de datos */
+  .stats{padding:0; border-top:1px solid var(--line-2); border-bottom:1px solid var(--line-2); background:linear-gradient(180deg,var(--bg-2),var(--bg))}
+  .stats-in{display:grid; grid-template-columns:repeat(4,1fr)}
+  @media (max-width:720px){ .stats-in{grid-template-columns:1fr 1fr} }
+  .stat{position:relative; padding:clamp(2rem,4vw,3.1rem) 1.1rem; text-align:center; transition:background .25s}
+  .stat + .stat::before{content:""; position:absolute; left:0; top:20%; bottom:20%; width:1px; background:linear-gradient(180deg,transparent,var(--line-2),transparent)}
+  @media (max-width:720px){ .stat + .stat::before{display:none} }
+  .stat:hover{background:color-mix(in srgb,var(--surface) 65%,transparent)}
+  .stat-ic{width:30px; height:30px; margin:0 auto .75rem; display:block; fill:none; stroke:var(--gold); stroke-width:1.35; stroke-linecap:round; stroke-linejoin:round}
+  .stat .num{display:block; font-family:var(--serif); font-weight:500; font-size:clamp(2.7rem,6vw,4.3rem); line-height:1; color:var(--ink); letter-spacing:.01em}
+  .stat .num .u{color:var(--gold); font-size:.5em; vertical-align:super; margin-left:.06em}
+  .stat .lbl{display:block; margin-top:.65rem; font-family:var(--sans); font-size:.7rem; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); font-weight:600}
+  .stat .sub{display:block; margin-top:.3rem; font-family:var(--serif); font-style:italic; font-size:.92rem; color:var(--muted)}
+
+  /* Palabras gigantes de fondo (decorativas) */
+  .ghost-sec{overflow:clip}
+  .ghost-sec::before{content:attr(data-ghost); position:absolute; top:clamp(.05em,2vw,.26em); left:50%; transform:translateX(-50%); font-family:var(--serif); font-weight:600; font-style:italic; font-size:clamp(6rem,24vw,20rem); line-height:.8; letter-spacing:-.02em; color:var(--ink); opacity:.038; white-space:nowrap; pointer-events:none; user-select:none; z-index:0}
+  .ghost-sec > .wrap{position:relative; z-index:1}
+
+  /* Escena con placa */
+  .band{position:relative; min-height:58vh; display:grid; place-items:center; overflow:hidden; padding:4rem 1rem}
+  .band .slot{position:absolute; inset:0; z-index:0}
+  .band .slot::before{content:""; position:absolute; inset:0; background:linear-gradient(180deg,color-mix(in srgb,#000 22%,transparent),color-mix(in srgb,#000 10%,transparent)); z-index:2}
+  .band-plaque{position:relative; z-index:3; text-align:center; max-width:42ch; background:color-mix(in srgb,var(--bg) 93%,transparent); backdrop-filter:blur(5px); border:1px solid var(--line-2); border-radius:6px; padding:clamp(2rem,4vw,3.2rem) clamp(1.8rem,4vw,3.4rem); box-shadow:0 40px 80px -40px rgba(0,0,0,.55)}
+  .band-plaque h2{font-size:clamp(2rem,5vw,3.4rem); margin:.5rem 0}
+
+  .feat{display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; margin-bottom:3.4rem}
+  @media (max-width:820px){ .feat{grid-template-columns:1fr 1fr} }
+  @media (max-width:520px){ .feat{grid-template-columns:1fr} }
+  .fcard{border:1px solid var(--line); border-radius:6px; overflow:hidden; background:var(--surface); transition:transform .25s, box-shadow .25s, border-color .25s}
+  .fcard:hover{transform:translateY(-5px); box-shadow:var(--shadow); border-color:var(--line-2)}
+  .fcard .slot{aspect-ratio:4/3}
+  .fcard .body{padding:1.2rem 1.3rem 1.4rem}
+  .fcard h3{font-size:1.5rem; font-weight:600; display:flex; justify-content:space-between; gap:.6rem; align-items:baseline}
+  .fcard .price{font-size:1.2rem; color:var(--accent); white-space:nowrap; font-weight:500}
+  .fcard p{color:var(--muted); font-size:.92rem; margin-top:.5rem; line-height:1.55}
+
+  /* Filtros */
+  .filters{display:flex; flex-wrap:wrap; gap:.5rem; margin:.9rem 0 2.6rem}
+  .chip{font-family:var(--sans); font-size:.74rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; padding:.62em 1.15em; border-radius:2px; border:1px solid var(--line-2); background:transparent; color:var(--muted); cursor:pointer; transition:background .18s,color .18s,border-color .18s}
+  .chip:hover{border-color:var(--accent); color:var(--accent)}
+  .chip[aria-pressed="true"]{background:var(--accent); color:var(--on-accent); border-color:var(--accent)}
+
+  .menu-cols{display:grid; grid-template-columns:1fr 1fr; gap:0 clamp(36px,6vw,80px)}
+  @media (max-width:760px){ .menu-cols{grid-template-columns:1fr} }
+  .menu-flow{columns:2; column-gap:clamp(36px,6vw,80px)}
+  @media (max-width:760px){ .menu-flow{columns:1} }
+  .menu-flow .menu-cat{break-inside:avoid; -webkit-column-break-inside:avoid}
+  .menu-cat{margin-bottom:2.8rem; break-inside:avoid}
+  .menu-cat[hidden]{display:none}
+  .menu-cat h3{font-family:var(--sans); font-size:.82rem; letter-spacing:.2em; text-transform:uppercase; display:flex; align-items:center; gap:1rem; margin-bottom:1.1rem; color:var(--accent); font-weight:600}
+  .menu-cat h3 i{flex:1; height:1px; background:var(--line-2)}
+  .dish{display:grid; grid-template-columns:1fr auto; gap:.15rem 1rem; padding:.72rem .6rem; margin:0 -.6rem; border-bottom:1px solid var(--line); border-radius:4px; transition:background .15s}
+  .dish:hover{background:color-mix(in srgb,var(--accent) 5%,transparent)}
+  .dish:last-child{border-bottom:0}
+  .dish .name{font-family:var(--serif); font-size:1.28rem; font-weight:500; color:var(--ink); display:flex; align-items:baseline; gap:.5rem; flex-wrap:wrap}
+  .dish .price{font-family:var(--serif); font-size:1.2rem; font-weight:500; white-space:nowrap; color:var(--accent)}
+  .dish .desc{grid-column:1/-1; color:var(--muted); font-size:.9rem; max-width:52ch; line-height:1.5}
+  .gram{color:var(--faint); font-size:.78rem; font-family:var(--sans)}
+  .tag{font-family:var(--sans); font-size:.55rem; letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:var(--gold); border:1px solid color-mix(in srgb,var(--gold) 55%,transparent); padding:.24em .55em; border-radius:2px}
+  .menu-note{margin-top:.8rem; color:var(--faint); font-size:.85rem; font-style:italic; font-family:var(--serif)}
+  .submeta{color:var(--faint); font-size:.72rem; letter-spacing:0; text-transform:none; font-weight:400; font-family:var(--serif); font-style:italic}
+
+  /* Marquee */
+  .marquee{overflow:hidden; border-block:1px solid var(--line); background:var(--bg-2); padding:1rem 0}
+  .marquee-track{display:inline-flex; white-space:nowrap; will-change:transform; animation:marq 34s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .marquee b{font-family:var(--serif); font-style:italic; font-weight:500; font-size:clamp(1.2rem,2.5vw,1.8rem); color:var(--ink)}
+  .marquee b::after{content:"✦"; margin:0 1.8rem; color:var(--gold); font-style:normal; font-size:.7em; vertical-align:middle}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  .gal{display:flex; gap:1.1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:1rem; scrollbar-width:thin}
+  .gal .slot{flex:0 0 min(78vw,380px); min-width:0; aspect-ratio:3/4; scroll-snap-align:start; border-radius:5px; border:1px solid var(--line-2)}
+  .gal-ctrls{display:flex; gap:.6rem; margin-top:1rem}
+  .iconbtn{width:48px; height:48px; border-radius:2px; border:1px solid var(--line-2); background:var(--surface); color:var(--ink); cursor:pointer; font-size:1.1rem; transition:transform .14s, border-color .2s, color .2s}
+  .iconbtn:hover{border-color:var(--accent); color:var(--accent)} .iconbtn:active{transform:scale(.92)}
+
+  #reservas{background:var(--bg-2)}
+  .resv-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(30px,5vw,68px); align-items:start}
+  @media (max-width:880px){ .resv-grid{grid-template-columns:1fr} }
+  .card{background:var(--surface); border:1px solid var(--line-2); border-radius:8px; padding:clamp(24px,4vw,38px); box-shadow:var(--shadow)}
+  form{display:grid; gap:1.05rem}
+  .row{display:grid; grid-template-columns:1fr 1fr; gap:1.05rem}
+  @media (max-width:520px){ .row{grid-template-columns:1fr} }
+  label{display:grid; gap:.4rem; font-family:var(--sans); font-size:.72rem; font-weight:500; color:var(--muted); letter-spacing:.1em; text-transform:uppercase}
+  input,select,textarea{font-family:var(--sans); font-size:1rem; color:var(--ink); background:var(--surface-2); border:1px solid var(--line-2); border-radius:3px; padding:.8rem .9rem; width:100%}
+  input::placeholder,textarea::placeholder{color:var(--faint)}
+  input:focus,select:focus,textarea:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+  textarea{resize:vertical; min-height:76px}
+  .form-foot{display:flex; align-items:center; gap:1rem; flex-wrap:wrap; margin-top:.3rem}
+  .result{display:none; margin-top:1.3rem; border:1px solid var(--good); background:color-mix(in srgb,var(--good) 8%,var(--surface)); border-radius:6px; padding:1.1rem 1.2rem; font-size:.95rem}
+  .result[data-show="1"]{display:block}
+  .result strong{font-family:var(--serif); font-size:1.3rem; font-weight:600; color:var(--ink)}
+  .result pre{white-space:pre-wrap; font-family:var(--sans); color:var(--muted); font-size:.88rem; margin:.6rem 0 1rem; line-height:1.6}
+  .info-list{display:grid; gap:1.4rem}
+  .info-list .k{font-family:var(--sans); font-size:.68rem; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); font-weight:600}
+  .info-list .v{font-family:var(--serif); font-size:1.32rem; margin-top:.2rem; color:var(--ink)}
+  .hours-grid{display:grid; grid-template-columns:auto 1fr; gap:.45rem 1.4rem; font-size:1rem; margin-top:.5rem; font-family:var(--serif)}
+  .hours-grid dt{color:var(--muted)} .hours-grid dd{margin:0; text-align:right; color:var(--ink)}
+  .hours-grid .today{color:var(--accent); font-weight:600}
+
+  footer{padding:clamp(54px,7vw,88px) 0 2.8rem; border-top:1px solid var(--line-2); color:var(--muted); font-size:.9rem; background:var(--bg-2)}
+  .foot-top{display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; margin-bottom:2.4rem; align-items:flex-start}
+  .foot-links{display:flex; gap:1.6rem; flex-wrap:wrap; font-family:var(--sans); font-size:.8rem; letter-spacing:.06em; text-transform:uppercase}
+  .foot-links a{text-decoration:none; color:var(--muted)} .foot-links a:hover{color:var(--accent)}
+  .fineprint{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-top:1.6rem; border-top:1px solid var(--line); font-size:.78rem; color:var(--faint); align-items:center}
+  .proposal{display:inline-flex; align-items:center; gap:.5rem; font-family:var(--sans); font-size:.66rem; letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:var(--gold); border:1px solid color-mix(in srgb,var(--gold) 50%,transparent); padding:.34rem .75rem; border-radius:2px}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important; transition:none!important; scroll-behavior:auto!important}
+    .marquee-track{white-space:normal; flex-wrap:wrap; justify-content:center}
+  }
+
+  /* Asistente / concierge (sin servidor) */
+  .ask-fab{position:fixed; right:clamp(16px,3vw,28px); bottom:clamp(16px,3vw,28px); z-index:80; display:inline-flex; align-items:center; gap:.55rem; font-family:var(--sans); font-size:.78rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--on-accent); background:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:.85rem 1.25rem; cursor:pointer; box-shadow:var(--shadow); transition:background .2s, transform .14s}
+  .ask-fab:hover{background:var(--accent-2)} .ask-fab:active{transform:scale(.97)}
+  .ask-fab svg{width:20px; height:20px; flex:none}
+  .ask-panel{position:fixed; right:clamp(12px,3vw,28px); bottom:calc(clamp(16px,3vw,28px) + 64px); z-index:81; width:min(380px,calc(100vw - 24px)); max-height:min(620px,calc(100vh - 120px)); display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line-2); border-radius:14px; box-shadow:0 50px 100px -40px rgba(60,35,18,.55); overflow:hidden}
+  .ask-panel[hidden]{display:none}
+  .ask-head{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.95rem 1.1rem; border-bottom:1px solid var(--line); background:var(--bg-2)}
+  .ask-title{display:flex; align-items:center; gap:.5rem; font-family:var(--serif); font-weight:600; font-size:1.14rem; color:var(--ink)}
+  .ask-dot{width:.5rem; height:.5rem; border-radius:999px; background:var(--good); box-shadow:0 0 0 3px color-mix(in srgb,var(--good) 20%,transparent)}
+  .ask-close{background:none; border:0; color:var(--muted); font-size:1.05rem; cursor:pointer; padding:.2rem .45rem; border-radius:3px; line-height:1}
+  .ask-close:hover{color:var(--accent)}
+  .ask-log{flex:1; overflow-y:auto; padding:1.1rem; display:flex; flex-direction:column; gap:.7rem; scrollbar-width:thin}
+  .ask-msg{max-width:88%; padding:.65rem .85rem; border-radius:13px; font-size:.92rem; line-height:1.5}
+  .ask-msg.bot{align-self:flex-start; background:var(--bg-2); color:var(--body); border:1px solid var(--line); border-bottom-left-radius:4px}
+  .ask-msg.me{align-self:flex-end; background:var(--accent); color:var(--on-accent); border-bottom-right-radius:4px}
+  .ask-msg .lnk{display:inline-flex; align-items:center; gap:.3em; margin-top:.55rem; font-family:var(--sans); font-size:.8rem; font-weight:600; color:var(--accent); text-decoration:none; border:1px solid color-mix(in srgb,var(--accent) 40%,transparent); padding:.42em .85em; border-radius:2px}
+  .ask-msg .lnk:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+  .ask-chips{display:flex; flex-wrap:wrap; gap:.4rem; padding:.2rem 1.1rem .7rem}
+  .ask-chip{font-family:var(--sans); font-size:.74rem; font-weight:500; color:var(--accent); background:transparent; border:1px solid color-mix(in srgb,var(--accent) 35%,transparent); border-radius:999px; padding:.42em .85em; cursor:pointer; transition:background .15s}
+  .ask-chip:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
+  .ask-form{display:flex; gap:.5rem; padding:.8rem 1.1rem 1.1rem; border-top:1px solid var(--line)}
+  .ask-form input{flex:1; font-family:var(--sans); font-size:.92rem; padding:.7rem .8rem; border:1px solid var(--line-2); border-radius:3px; background:var(--surface-2); color:var(--ink)}
+  .ask-form input:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+  .ask-send{background:var(--accent); color:var(--on-accent); border:0; border-radius:3px; width:46px; cursor:pointer; font-size:1.15rem}
+  .ask-send:hover{background:var(--accent-2)}
+  @media (max-width:520px){ .ask-fab span{display:none} .ask-fab{padding:.95rem; border-radius:999px} }
+
+  /* Movimiento 3D sutil (parallax + tilt en tarjetas) */
+  [data-parallax] img{will-change:transform; backface-visibility:hidden}
+  .fcard{position:relative}
+  .tilt-sheen{position:absolute; inset:0; z-index:3; pointer-events:none; opacity:0; border-radius:inherit; transition:opacity .3s ease; background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%), rgba(255,255,255,.4), rgba(255,255,255,0) 60%); mix-blend-mode:soft-light}
+  @media (hover:none),(pointer:coarse){ .tilt-sheen{display:none} }
+
+  /* ===== Platillos en órbita — escena 3D interactiva ===== */
+  #destacados{padding:clamp(66px,8vw,116px) 0; overflow:hidden}
+  .orb{position:relative; container-type:inline-size; --orb-accent:#7b2d3a; --orb-band:#ecdcdd}
+  .orb:focus-visible{outline:2px solid var(--accent); outline-offset:8px; border-radius:8px}
+  .orb-head{display:flex; justify-content:space-between; align-items:flex-end; gap:1rem 1.4rem; flex-wrap:wrap; margin-bottom:clamp(1.3rem,3vw,2.2rem)}
+  .orb-head h2{font-size:clamp(2rem,5.4vw,3.6rem); margin-top:.5rem; font-weight:500}
+  .orb-nav{display:flex; gap:.6rem}
+  .orb-arrow{width:52px; height:52px; border-radius:999px; border:1px solid var(--line-2); background:var(--surface); color:var(--ink); font-size:1.5rem; line-height:0; cursor:pointer; display:grid; place-items:center; transition:transform .14s, border-color .2s, color .2s}
+  .orb-arrow:hover{border-color:var(--accent); color:var(--accent)}
+  .orb-arrow:active{transform:scale(.92)}
+
+  .orb-stage{display:grid; grid-template-columns:1.06fr .94fr; gap:clamp(1.4rem,4vw,3.2rem); align-items:center}
+  @container (max-width:780px){ .orb-stage{grid-template-columns:1fr; gap:1.4rem} }
+
+  .orb-scene{position:relative; width:100%; max-width:min(100%,520px); margin-inline:auto; aspect-ratio:1/1; touch-action:pan-y}
+  .orb-halo{position:absolute; inset:4%; border-radius:50%; z-index:0; filter:blur(8px);
+    background:radial-gradient(circle at 50% 44%, color-mix(in srgb,var(--orb-band) 92%,transparent), transparent 68%)}
+  .orb-ring{position:absolute; inset:0; z-index:1; pointer-events:none; overflow:visible}
+  .orb-ring circle{fill:none; stroke:color-mix(in srgb,var(--gold) 50%,transparent); stroke-width:.5; stroke-dasharray:1.4 5; opacity:.7}
+  .orb-arcpath{fill:none; stroke:var(--orb-accent); stroke-width:7; stroke-linecap:round; opacity:.5; transition:stroke .9s ease}
+  .orb-plates{position:absolute; inset:10%; z-index:2}
+  .orb-plate{position:absolute; inset:0; border-radius:50%; overflow:hidden; visibility:hidden; border:5px solid #fff;
+    transform-origin:50% -120%; will-change:transform,opacity;
+    box-shadow:0 34px 60px -26px rgba(60,35,18,.6), 0 8px 16px -8px rgba(60,35,18,.4)}
+  .orb-plate img{width:100%; height:100%; object-fit:cover}
+  .orb-pager{position:absolute; left:-2px; top:50%; transform:translateY(-50%); z-index:4; display:flex; flex-direction:column; gap:.55rem; margin:0; padding:0; list-style:none}
+  @container (max-width:780px){ .orb-pager{left:50%; top:auto; bottom:-10px; transform:translateX(-50%); flex-direction:row} }
+  .orb-dot{width:9px; height:9px; padding:0; border:0; border-radius:999px; background:color-mix(in srgb,var(--ink) 28%,transparent); cursor:pointer; transition:transform .3s, background .3s}
+  .orb-dot[aria-current="true"]{background:var(--accent); transform:scale(1.55)}
+
+  .orb-info{min-width:0}
+  @container (max-width:780px){ .orb-info{text-align:center} }
+  .orb-eyebrow{font-family:var(--sans); font-size:.7rem; letter-spacing:.26em; text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 .5rem; min-height:1em}
+  .orb-title{margin:0 0 1.1rem; line-height:.9}
+  .orb-title span{display:block; font-family:var(--serif)}
+  .orb-title .t1{font-weight:300; font-style:italic; font-size:clamp(2rem,5.5vw,3.4rem); color:var(--muted); will-change:clip-path}
+  .orb-title .t2{font-weight:600; font-size:clamp(2.9rem,8.4vw,5rem); color:var(--ink); letter-spacing:-.012em; will-change:clip-path}
+  .orb-card{position:relative; max-width:30rem; background:color-mix(in srgb,var(--surface) 82%,transparent); border:1px solid var(--line-2); border-radius:14px; padding:clamp(1.1rem,2.4vw,1.45rem) clamp(1.2rem,2.6vw,1.6rem); box-shadow:0 26px 54px -36px rgba(60,35,18,.42); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px)}
+  @container (max-width:780px){ .orb-card{margin-inline:auto} }
+  .orb-badgerow{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:.85rem}
+  .orb-badge{font-family:var(--sans); font-size:.6rem; letter-spacing:.17em; text-transform:uppercase; font-weight:700; color:var(--on-accent); background:var(--orb-accent); padding:.45em .8em; border-radius:999px; transition:background .7s ease}
+  .orb-price{font-family:var(--serif); font-size:clamp(1.45rem,3.4vw,1.95rem); font-weight:600; color:var(--accent); white-space:nowrap}
+  .orb-tabs{display:flex; gap:1.3rem; border-bottom:1px solid var(--line); margin-bottom:.8rem}
+  @container (max-width:780px){ .orb-tabs{justify-content:center} }
+  .orb-tab{background:none; border:0; padding:.25rem 0 .55rem; margin-bottom:-1px; font-family:var(--sans); font-size:.76rem; letter-spacing:.03em; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; transition:color .2s, border-color .2s}
+  .orb-tab[aria-selected="true"]{color:var(--ink); border-color:var(--accent); font-weight:600}
+  .orb-bodies{display:grid; min-height:5.2em}
+  .orb-body{grid-area:1/1; margin:0}
+  .orb-body[hidden]{display:none}
+  .orb-desc{color:var(--body); font-size:.95rem; line-height:1.55}
+  .orb-ingr{display:flex; flex-wrap:wrap; gap:.4rem; padding:0; list-style:none}
+  @container (max-width:780px){ .orb-ingr{justify-content:center} }
+  .orb-ingr li{font-family:var(--sans); font-size:.75rem; color:var(--muted); background:color-mix(in srgb,var(--ink) 6%,transparent); border-radius:999px; padding:.34em .8em}
+  .orb-cta{display:flex; gap:.7rem; flex-wrap:wrap; margin-top:1.1rem}
+  @container (max-width:780px){ .orb-cta{justify-content:center} }
+  .orb-cta .btn{padding:.9em 1.5em}
+  .orb-strip{display:flex; gap:.7rem; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:clamp(1.5rem,3.5vw,2.4rem)}
+  .orb-thumb{width:60px; height:60px; padding:0; border-radius:50%; overflow:hidden; border:2px solid var(--line-2); background:none; cursor:pointer; opacity:.55; transition:opacity .3s, border-color .3s, transform .3s}
+  .orb-thumb img{width:100%; height:100%; object-fit:cover}
+  .orb-thumb:hover{opacity:.85}
+  .orb-thumb[aria-current="true"]{opacity:1; border-color:var(--accent); transform:scale(1.08)}
+
+  /* ===== Accesibilidad: saltar al contenido (punto 14/accesibilidad) ===== */
+  .skip-link{position:absolute; left:50%; top:8px; transform:translateX(-50%) translateY(-160%); z-index:200; background:var(--accent); color:var(--on-accent); padding:.7em 1.2em; border-radius:3px; font-family:var(--sans); font-size:.8rem; font-weight:600; text-decoration:none; transition:transform .2s}
+  .skip-link:focus{transform:translateX(-50%) translateY(0)}
+
+  /* ===== Botón modo claro/oscuro (punto 21) ===== */
+  .theme-toggle{margin-left:1.3rem; flex:0 0 auto; width:40px; height:40px; display:grid; place-items:center; border:1px solid var(--line-2); background:var(--surface); color:var(--muted); border-radius:999px; cursor:pointer; transition:color .2s,border-color .2s,background .2s,transform .14s}
+  .theme-toggle:hover{color:var(--accent); border-color:var(--accent)}
+  .theme-toggle:active{transform:scale(.92)}
+  .theme-toggle svg{width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+  .theme-toggle .i-sun{display:none}
+  :root[data-theme="dark"] .theme-toggle .i-sun{display:block}
+  :root[data-theme="dark"] .theme-toggle .i-moon{display:none}
+  .theme-toggle + .nav-cta{margin-left:1.1rem}
+  @media (max-width:880px){ .theme-toggle{margin-left:auto} }
+
+  /* ===== Honeypot antispam (punto 18): invisible para personas, visible para bots ===== */
+  .hp{position:absolute !important; left:-9999px !important; top:auto; width:1px; height:1px; overflow:hidden}
+
+  /* ===== Validación de formulario (punto 17) ===== */
+  #resv label.invalid > input, #resv label.invalid > select, #resv label.invalid > textarea{border-color:var(--accent-2); background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+  .field-err{display:none; color:var(--accent-2); font-family:var(--sans); font-size:.76rem; font-weight:500; margin-top:.35rem}
+  #resv label.invalid .field-err{display:block}
+
+  /* ===== Aviso de cookies (punto 5) ===== */
+  .cookie-banner{position:fixed; left:50%; bottom:clamp(14px,3vw,26px); transform:translateX(-50%); z-index:120; width:min(680px,calc(100% - 28px)); display:flex; gap:.9rem 1.4rem; align-items:center; flex-wrap:wrap; justify-content:space-between; background:var(--surface); border:1px solid var(--line-2); border-radius:9px; box-shadow:var(--shadow); padding:1.05rem 1.25rem}
+  .cookie-banner[hidden]{display:none}   /* el atributo hidden debe poder ocultarlo pese a display:flex */
+  .cookie-banner p{font-family:var(--sans); font-size:.85rem; color:var(--body); margin:0; flex:1 1 320px; line-height:1.55}
+  .cookie-banner a{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .cookie-actions{display:flex; gap:.6rem; flex-wrap:wrap}
+  .cookie-actions .btn{padding:.78em 1.3em; font-size:.72rem}
+  @media (max-width:520px){ .cookie-actions{width:100%} .cookie-actions .btn{flex:1} }
+
+  /* ===== Pie: enlaces legales ===== */
+  .foot-legal{display:flex; gap:1.1rem 1.6rem; flex-wrap:wrap; align-items:center; margin-top:.1rem; font-family:var(--sans); font-size:.76rem}
+  .foot-legal a, .linklike{color:var(--muted); text-decoration:none; background:none; border:0; padding:0; font:inherit; cursor:pointer; letter-spacing:.02em; transition:color .18s}
+  .foot-legal a:hover, .linklike:hover{color:var(--accent)}
+
+  /* ===== Modo oscuro (punto 21) — misma marca, paleta cálida y legible ===== */
+  :root[data-theme="dark"]{
+    --bg:#17120e; --bg-2:#1e1711; --surface:#241c15; --surface-2:#2c231a;
+    --line:#3a2e22; --line-2:#4b3b2b;
+    --ink:#f4ebdd; --body:#e7dcca; --muted:#c0b099; --faint:#9c8c76;
+    --accent:#e2949d; --accent-2:#edaab1; --gold:#d8af5e; --on-accent:#2a1216;
+    --good:#6fbf8f;
+    --shadow:0 42px 84px -50px rgba(0,0,0,.72);
+  }
+  :root[data-theme="dark"] body{color-scheme:dark}
+  :root[data-theme="dark"] .slot{background:linear-gradient(135deg,#2a2017,#201811 70%)}
+  :root[data-theme="dark"] .orb-plate{border-color:#2c231a}
+  :root[data-theme="dark"] .framed{box-shadow:0 42px 84px -50px rgba(0,0,0,.8)}
+
+  /* === Separación de secciones: ritmo claro de bloques y rótulos legibles === */
+  /* Fondos alternos: cada sección contrasta con la anterior (adiós al "todo de corrido") */
+  #casa, #galeria{background:var(--bg-2)}
+  /* Filete fino al inicio de cada sección: separación nítida (sin duplicar el de "cifras") */
+  #casa, .band, #carta, #galeria, #barra, #reservas, #visita{border-top:1px solid var(--line)}
+  /* Marca editorial (línea corta) antes de cada rótulo: dice "esto es una sección nueva" */
+  .eyebrow::before{content:""; width:2.2em; height:1px; background:currentColor; opacity:.55; flex:0 0 auto}
+  /* El menú resalta la sección que se está viendo */
+  nav.links a.active{color:var(--accent)}
+  nav.links a.active::after{content:""; position:absolute; left:0; right:0; bottom:-6px; height:1.5px; background:var(--accent); border-radius:2px}
+
+  /* ===== Más aire y claridad en móvil (que no se vea amontonado) ===== */
+  @media (max-width:600px){
+    /* Encabezado más ligero: menos peso arriba */
+    .brand .word{font-size:1.3rem}
+    .brand .word small{letter-spacing:.14em; font-size:.5rem; margin-top:.22em}
+    /* Más respiro vertical entre secciones de contenido */
+    #destacados, #casa, #carta, #galeria, #barra, #reservas, #visita{padding-top:86px; padding-bottom:86px}
+    .sec-head{margin-bottom:2.7rem}
+    /* Separación de sección más nítida en pantalla chica */
+    #casa, .band, #carta, #galeria, #barra, #reservas, #visita{border-top-color:var(--line-2)}
+    /* Listas (carta y cócteles): que cada platillo respire y se lea claro */
+    .dish{padding:1.1rem .55rem; gap:.45rem 1rem}
+    .menu-cat{margin-bottom:3.3rem}
+    .menu-cat h3{margin-bottom:1.45rem}
+    /* Párrafos de intro con más aire */
+    .lead-p{margin-bottom:1.5rem}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#top">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Casa Bellota — inicio">
+      <span class="mark">
+        <svg class="acorn" width="22" height="26" viewBox="0 0 24 28" aria-hidden="true">
+          <path d="M12 2.4c.9 1 .9 2.2.2 3.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M5.4 7.3c0-1.1 2.9-2.3 6.6-2.3s6.6 1.2 6.6 2.3c0 1.3-.9 2.4-2 2.4H7.4c-1.1 0-2-1.1-2-2.4Z" fill="currentColor" opacity=".55"/>
+          <path d="M6.6 10.3h10.8c0 5.2-2.6 11-5.4 11s-5.4-5.8-5.4-11Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="word">Casa Bellota<small>Jamón · Cocina española</small></span>
+    </a>
+    <nav class="links" aria-label="Navegación principal">
+      <a href="#carta">Carta</a>
+      <a href="#barra">Cócteles</a>
+      <a href="#galeria">Galería</a>
+      <a href="#visita">Visítanos</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Modo claro / oscuro">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.4v2.3M12 19.3v2.3M4.4 4.4l1.6 1.6M18 18l1.6 1.6M2.4 12h2.3M19.3 12h2.3M4.4 19.6l1.6-1.6M18 6l1.6-1.6"/></svg>
+    </button>
+    <div class="nav-cta"><a class="btn" href="#reservas">Reservar</a></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="status" id="status" data-open="0" aria-live="polite"><span class="led"></span><span id="status-text">Consultando horario…</span></span>
+        <p class="eyebrow hero-eyebrow">Jamonería ibérica · Cocina española</p>
+        <h1 class="title"><span class="l1">España</span><span class="l2"><em>recién</em> cortada</span></h1>
+        <div class="ornament left" aria-hidden="true"><b>✦ DESDE LA BELLOTA</b></div>
+        <p class="lede">Jamón ibérico de bellota, tapas y paella. La tradición española, reinventada y cortada a cuchillo frente a ti.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#reservas">Reservar mesa</a>
+          <a class="btn ghost" href="#carta">Ver la carta</a>
+        </div>
+      </div>
+      <figure class="hero-figure rv" style="margin:0">
+        <div class="frame slot" data-parallax="0.06"><img src="fotos/hero.webp" alt="Corte de jamón ibérico de bellota recién rebanado a cuchillo" fetchpriority="high" decoding="async"></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FRANJA DE DATOS -->
+  <section class="stats" aria-label="Casa Bellota en cifras">
+    <div class="stats-in rv">
+      <div class="stat">
+        <svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.3l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>
+        <span class="num tnum">4.4</span>
+        <span class="lbl">En OpenTable</span>
+        <span class="sub">114 reseñas · Comida 4.5</span>
+      </div>
+      <div class="stat">
+        <svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M16 3c-1.5 0-2.5 2-2.5 5s1 4 2.5 4 2.5-1 2.5-4-1-5-2.5-5zM16 12v9"/></svg>
+        <span class="num tnum">5</span>
+        <span class="lbl">Cortes de jamón</span>
+        <span class="sub">ibérico, cortado a cuchillo</span>
+      </div>
+      <div class="stat">
+        <svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-8 8zM12 13v6M8 20h8"/></svg>
+        <span class="num tnum">+20</span>
+        <span class="lbl">Cócteles de autor</span>
+        <span class="sub">y clásicos de la barra</span>
+      </div>
+      <div class="stat">
+        <svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4"/></svg>
+        <span class="num tnum">7</span>
+        <span class="lbl">Días a la semana</span>
+        <span class="sub">reservas 24/7 por WhatsApp</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATILLOS EN ÓRBITA (escena 3D interactiva) -->
+  <section id="destacados" aria-label="Platillos destacados">
+    <div class="wrap">
+      <div class="orb rv" id="orb" role="region" aria-roledescription="carrusel" aria-label="Platillos de Casa Bellota" tabindex="0"></div>
+    </div>
+  </section>
+
+  <!-- LA CASA -->
+  <section id="casa" class="ghost-sec" data-ghost="bellota">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">La casa · Tradición reinventada</span>
+        <h2 style="font-size:clamp(2.2rem,5.5vw,3.6rem); margin:.5em 0 .5em">El sabor de España,<br>sin atajos</h2>
+        <p class="lead-p">Jamón ibérico de bellota, quesos curados y embutidos que se cortan en el momento.</p>
+        <p class="muted">De la tortilla española a la paella valenciana, cada plato respeta la receta de siempre y la lleva un paso más allá. Buen vino, cócteles de autor y la barra de jamón como corazón de la casa.</p>
+      </div>
+      <figure class="slot media framed rv" style="margin:0"><img src="fotos/fideua.webp" alt="Fideuá de la casa con camarones" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- ESCENA: BARRA DE JAMÓN -->
+  <section class="band">
+    <div class="slot" data-parallax="0.12"><img src="fotos/ambiente.webp" alt="Mesa servida con tapas y cócteles de la casa" loading="lazy" decoding="async"></div>
+    <div class="band-plaque rv">
+      <span class="eyebrow" style="justify-content:center">La barra de jamón</span>
+      <h2>Recién cortado,<br>frente a ti</h2>
+      <p class="muted">Del ibérico de bellota al gran reserva: pídelo a cuchillo y acompáñalo con una copa de la casa.</p>
+    </div>
+  </section>
+
+  <!-- CARTA (COMIDA) -->
+  <section id="carta" class="ghost-sec" data-ghost="carta">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">La carta</span>
+        <h2>Para compartir, como en España</h2>
+      </div>
+
+      <!-- destacados con foto -->
+      <div class="feat rv">
+        <div class="fcard">
+          <div class="slot"><img src="fotos/jamon.webp" alt="Plato de jamón ibérico con rúcula y frutos secos" loading="lazy" decoding="async"></div>
+          <div class="body"><h3>Jamón de Bellota <span class="price tnum">$1,049</span></h3><p>Recién cortado a cuchillo. 80 g · también 40 g $589.</p></div>
+        </div>
+        <div class="fcard">
+          <div class="slot"><img src="fotos/paella.webp" alt="Paella valenciana con mejillones, almejas y camarón" loading="lazy" decoding="async"></div>
+          <div class="body"><h3>Paella Valenciana <span class="price tnum">$489</span></h3><p>Camarones enteros, mejillones frescos, calamar y chorizo español. Familiar (3p) $1,119.</p></div>
+        </div>
+        <div class="fcard">
+          <div class="slot"><img src="fotos/pulpo.webp" alt="Pulpo a la brasa con tomate y limón" loading="lazy" decoding="async"></div>
+          <div class="body"><h3>Pulpo Cantábrico <span class="price tnum">$395</span></h3><p>Imperdible de la casa, a la brasa.</p></div>
+        </div>
+      </div>
+
+      <div class="rv"><span class="eyebrow">Explora la carta completa</span></div>
+      <div class="filters" role="group" aria-label="Filtrar la carta por sección">
+        <button type="button" class="chip" data-f="all" aria-pressed="true">Todo</button>
+        <button type="button" class="chip" data-f="picar" aria-pressed="false">Para picar</button>
+        <button type="button" class="chip" data-f="entradas" aria-pressed="false">Entradas</button>
+        <button type="button" class="chip" data-f="principales" aria-pressed="false">Principales</button>
+        <button type="button" class="chip" data-f="jamon" aria-pressed="false">Jamón</button>
+        <button type="button" class="chip" data-f="bocatas" aria-pressed="false">Bocatas</button>
+        <button type="button" class="chip" data-f="postres" aria-pressed="false">Postres</button>
+      </div>
+
+      <div class="menu-flow">
+        <div class="menu-cat rv" data-cat="picar">
+          <h3>Para picar <i></i></h3>
+          <div class="dish"><div class="name">Pimientos del Padrón <span class="gram">50g</span></div><div class="price tnum">$159</div></div>
+          <div class="dish"><div class="name">Selección Carnes Frías <span class="gram">80g</span></div><div class="price tnum">$369</div></div>
+          <div class="dish"><div class="name">Fuet Catalán <span class="gram">50g</span></div><div class="price tnum">$159</div></div>
+          <div class="dish"><div class="name">Chistorra Ibérica a la Plancha <span class="gram">150g</span></div><div class="price tnum">$249</div></div>
+          <div class="dish"><div class="name">Queso Manchego Curado <span class="gram">50g</span></div><div class="price tnum">$135</div></div>
+          <div class="dish"><div class="name">Tabla de Quesos <span class="gram">150g</span></div><div class="price tnum">$359</div></div>
+          <div class="dish"><div class="name">Selección de Olivas <span class="gram">120g</span></div><div class="price tnum">$99</div></div>
+          <div class="dish"><div class="name">Sobrasada <span class="gram">70g</span></div><div class="price tnum">$135</div></div>
+        </div>
+        <div class="menu-cat rv" data-cat="entradas">
+          <h3>Entradas <i></i></h3>
+          <div class="dish"><div class="name">Patatas Bravas Ibéricas</div><div class="price tnum">$215</div></div>
+          <div class="dish"><div class="name">Croquetas Caseras de Jamón</div><div class="price tnum">$190</div></div>
+          <div class="dish"><div class="name">Camarones San Agustín</div><div class="price tnum">$229</div></div>
+          <div class="dish"><div class="name">Láminas de Atún con Salsa Cítrica</div><div class="price tnum">$215</div></div>
+          <div class="dish"><div class="name">Tartar de Atún Aleta Amarilla</div><div class="price tnum">$289</div></div>
+          <div class="dish"><div class="name">Tacos Crujientes de Perejil <span class="gram">3 pzs</span></div><div class="price tnum">$169</div></div>
+          <div class="dish"><div class="name">Espárragos con Jamón Gran Reserva</div><div class="price tnum">$280</div></div>
+          <div class="dish"><div class="name">Ensalada Ibérica de la Casa</div><div class="price tnum">$225</div></div>
+          <div class="dish"><div class="name">Carpaccio Fino de Tomate</div><div class="price tnum">$189</div></div>
+          <div class="dish"><div class="name">Corte Fino de Res</div><div class="price tnum">$349</div></div>
+          <div class="dish"><div class="name">Tortilla Española con Sobrasada</div><div class="price tnum">$249</div></div>
+          <div class="dish"><div class="name">Canelones de la Huerta</div><div class="price tnum">$249</div></div>
+        </div>
+        <div class="menu-cat rv" data-cat="principales">
+          <h3>Principales <i></i></h3>
+          <div class="dish"><div class="name">Rib Eye a la Mantequilla 30 días <span class="gram">700g</span></div><div class="price tnum">$1,499</div></div>
+          <div class="dish"><div class="name">Tacos Supremos Castellanos <span class="gram">3 pzs</span></div><div class="price tnum">$249</div></div>
+          <div class="dish"><div class="name">Mini Hamburguesa Ibérica Premium</div><div class="price tnum">$179</div></div>
+          <div class="dish"><div class="name">Pasta Mar y Tierra</div><div class="price tnum">$399</div></div>
+          <div class="dish"><div class="name">Filete Bellota <span class="gram">250g</span></div><div class="price tnum">$389</div></div>
+          <div class="dish"><div class="name">Salmón Alcaparrado</div><div class="price tnum">$520</div></div>
+          <div class="dish"><div class="name">Fideuá de la Casa <span class="tag">imperdible</span></div><div class="price tnum">$349</div><div class="desc">Fideos cambray con camarones y pulpo, cocido en caldo de robalo. Familiar $799.</div></div>
+        </div>
+        <div class="menu-cat rv" data-cat="jamon">
+          <h3>Jamón premium recién cortado <i></i></h3>
+          <div class="dish"><div class="name">Selección Casa Bellota <span class="gram">90g</span></div><div class="price tnum">$799</div></div>
+          <div class="dish"><div class="name">Jamón Ibérico de Campo <span class="gram">80g</span></div><div class="price tnum">$849</div></div>
+          <div class="dish"><div class="name">Jamón Ibérico de Bellota <span class="tag">imperdible</span> <span class="gram">80g</span></div><div class="price tnum">$1,049</div></div>
+          <div class="dish"><div class="name">Jamón Gran Reserva <span class="gram">80g</span></div><div class="price tnum">$689</div></div>
+          <div class="dish"><div class="name">Surtido Bellota + Queso Gran Reserva <span class="gram">100g</span></div><div class="price tnum">$699</div></div>
+        </div>
+        <div class="menu-cat rv" data-cat="bocatas">
+          <h3>Bocatas <span class="submeta">completa / media</span> <i></i></h3>
+          <div class="dish"><div class="name">Bocata de Jamón Ibérico de Bellota</div><div class="price tnum">$449 / $249</div></div>
+          <div class="dish"><div class="name">Bocata de Jamón Ibérico de Campo</div><div class="price tnum">$399 / $219</div></div>
+          <div class="dish"><div class="name">Bocata de Jamón Gran Reserva</div><div class="price tnum">$249 / $169</div></div>
+          <div class="dish"><div class="name">Bocata de Lechón</div><div class="price tnum">$299 / $179</div></div>
+          <div class="dish"><div class="name">Bocata de Embutidos</div><div class="price tnum">$349 / $199</div><div class="desc">Salchichón, chorizo, lomo y fuet. Tradicional o reinventada.</div></div>
+        </div>
+        <div class="menu-cat rv" data-cat="postres">
+          <h3>Postres <i></i></h3>
+          <div class="dish"><div class="name">Pay de Plátano con Cajeta y Nuez</div><div class="price tnum">$255</div></div>
+          <div class="dish"><div class="name">Pay Vasco</div><div class="price tnum">$249</div></div>
+          <div class="dish"><div class="name">Crema Catalana</div><div class="price tnum">$189</div></div>
+        </div>
+      </div>
+      <p class="menu-note rv">Precios en pesos (MXN). Gramajes aproximados. Carta sujeta a disponibilidad de temporada.</p>
+    </div>
+  </section>
+
+  <!-- MARQUEE DE ESPECIALIDADES -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <b>Jamón ibérico de bellota</b><b>Paella valenciana</b><b>Pulpo a la brasa</b><b>Tortilla española</b><b>Cócteles de autor</b><b>Fideuá de la casa</b><b>Croquetas de jamón</b>
+      <b>Jamón ibérico de bellota</b><b>Paella valenciana</b><b>Pulpo a la brasa</b><b>Tortilla española</b><b>Cócteles de autor</b><b>Fideuá de la casa</b><b>Croquetas de jamón</b>
+    </div>
+  </div>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <div class="wrap">
+      <div class="sec-head rv" style="display:flex; justify-content:space-between; align-items:flex-end; max-width:none; flex-wrap:wrap; gap:1rem">
+        <div><span class="eyebrow">Galería</span><h2 style="margin-top:.5rem">De la cocina a la mesa</h2></div>
+        <div class="gal-ctrls">
+          <button class="iconbtn" id="gal-prev" aria-label="Anterior">‹</button>
+          <button class="iconbtn" id="gal-next" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+      <div class="gal rv" id="gal" tabindex="0" aria-label="Galería de fotos, usa las flechas para navegar">
+        <div class="slot"><img src="fotos/embutido.webp" alt="Tabla de jamón ibérico con nueces y croquetas de la casa" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/tortilla.webp" alt="Tortilla española con pimiento del padrón" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/croquetas.webp" alt="Croquetas crujientes servidas sobre salsa en plato blanco" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/coctel1.webp" alt="Espresso martini y cóctel de frutos rojos" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/bravas.webp" alt="Patatas bravas ibéricas" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/spritz.webp" alt="Aperol Spritz acompañado de una tapa de la casa" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/jamon-barra.webp" alt="Plato de jamón ibérico con rúcula y cócteles en la barra" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/payvasco.webp" alt="Pay vasco, tarta de queso" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/cocteles-barra.webp" alt="Dos cócteles de autor servidos en la barra" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/coctel2.webp" alt="Spritz y gin tonics de la casa" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/mesa.webp" alt="Mesa servida con tabla de quesos, botanas y cóctel" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/tacos.webp" alt="Tacos crujientes de maíz azul" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/torrija.webp" alt="Torrija caramelizada con azúcar glas" loading="lazy" decoding="async"></div>
+        <div class="slot"><img src="fotos/paynuez.webp" alt="Pay de plátano con cajeta y nuez" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BARRA / CÓCTELES -->
+  <section id="barra" class="ghost-sec" data-ghost="barra">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">La barra</span>
+        <h2>Cócteles de autor</h2>
+      </div>
+      <div class="menu-cols">
+        <div>
+          <div class="menu-cat rv">
+            <h3>Selectos de la casa <i></i></h3>
+            <div class="dish"><div class="name">Aperol Spritz <span class="gram">360 ml</span></div><div class="price tnum">$215</div><div class="desc">Prosecco D.O.C., Aperol, soda y rodaja de naranja.</div></div>
+            <div class="dish"><div class="name">Spritz Blank</div><div class="price tnum">$189</div><div class="desc">Vermouth blanco, mineral, cava brut, aceitunas y romero.</div></div>
+            <div class="dish"><div class="name">NY Whisky Sour</div><div class="price tnum">$169</div><div class="desc">Limón, sirope, whisky bourbon y vino tinto.</div></div>
+            <div class="dish"><div class="name">Ruso Ibérico <span class="gram">285 ml</span></div><div class="price tnum">$189</div><div class="desc">Absolut, Pacharán Zoco y arándano.</div></div>
+            <div class="dish"><div class="name">Pisco Sour</div><div class="price tnum">$195</div><div class="desc">Limón, sirope, pisco y bitters de Angostura.</div></div>
+            <div class="dish"><div class="name">Mezcalina</div><div class="price tnum">$179</div><div class="desc">Mezcal, infusión de jamaica, chile ancho y fresa.</div></div>
+            <div class="dish"><div class="name">Very Berries</div><div class="price tnum">$189</div><div class="desc">Limón, sirope, licor de marrasquino y ron spiced.</div></div>
+            <div class="dish"><div class="name">Midori Sour</div><div class="price tnum">$195</div><div class="desc">Limón, sirope, licor de melón y cereza marrasquino.</div></div>
+            <div class="dish"><div class="name">Martini <span class="gram">150 ml</span></div><div class="price tnum">$189</div><div class="desc">Ginebra y vermut extra dry.</div></div>
+            <div class="dish"><div class="name">Smash Cilantro</div><div class="price tnum">$175</div><div class="desc">Cilantro fresco, vodka y maracuyá.</div></div>
+            <div class="dish"><div class="name">Spicy Padrón</div><div class="price tnum">$189</div><div class="desc">Chile del padrón infusionado, mezcal y maracuyá.</div></div>
+            <div class="dish"><div class="name">Aperol Sandía</div><div class="price tnum">$189</div><div class="desc">Aperol, vodka y sandía, escarchado con Miguelito.</div></div>
+            <div class="dish"><div class="name">Kalimoxto</div><div class="price tnum">$189</div><div class="desc">Tinto de la casa con cola y champagne.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="menu-cat rv">
+            <h3>Clásicos <i></i></h3>
+            <div class="dish"><div class="name">Whisky Smash</div><div class="price tnum">$169</div></div>
+            <div class="dish"><div class="name">Margarita <span class="gram">350 ml</span></div><div class="price tnum">$189</div></div>
+            <div class="dish"><div class="name">Negroni <span class="gram">285 ml</span></div><div class="price tnum">$189</div></div>
+            <div class="dish"><div class="name">St. Germain Spritz</div><div class="price tnum">$219</div></div>
+            <div class="dish"><div class="name">Espresso Martini</div><div class="price tnum">$189</div></div>
+            <div class="dish"><div class="name">Old Fashioned</div><div class="price tnum">$189</div></div>
+            <div class="dish"><div class="name">Godfather</div><div class="price tnum">$189</div></div>
+          </div>
+          <div class="menu-cat rv">
+            <h3>Clericot & Sangría <i></i></h3>
+            <div class="dish"><div class="name">Clericot · copa</div><div class="price tnum">$219</div></div>
+            <div class="dish"><div class="name">Clericot · jarra (tinto / blanco / rosado)</div><div class="price tnum">$799</div></div>
+            <div class="dish"><div class="name">Sangría · copa</div><div class="price tnum">$219</div></div>
+            <div class="dish"><div class="name">Sangría · jarra</div><div class="price tnum">$799</div></div>
+          </div>
+          <div class="menu-cat rv">
+            <h3>Omakase de bebidas <i></i></h3>
+            <div class="dish"><div class="name">Deja que te sorprenda el mixólogo estrella</div><div class="price tnum">$195</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVAS 24/7 -->
+  <section id="reservas" class="ghost-sec" data-ghost="mesa">
+    <div class="wrap resv-grid">
+      <div class="rv">
+        <span class="eyebrow">Reservas · 24/7</span>
+        <h2 style="font-size:clamp(2.2rem,5.5vw,3.6rem); margin:.5em 0 .5em">Aparta tu mesa<br>a la hora que sea</h2>
+        <p class="muted" style="margin-bottom:1.9rem; max-width:42ch">Déjanos los datos y preparamos tu mensaje de WhatsApp listo para enviar. Te confirmamos en minutos.</p>
+        <div class="info-list">
+          <div><div class="k">WhatsApp</div><div class="v"><a href="https://wa.me/528131836213">+52 81 3183 6213</a> <span style="font-family:var(--sans);font-size:.78rem;color:var(--faint)">(por confirmar)</span></div></div>
+          <div><div class="k">Instagram</div><div class="v"><a href="https://instagram.com/casabellota.mx" target="_blank" rel="noopener">@casabellota.mx</a></div></div>
+          <div><div class="k">Correo</div><div class="v" style="font-size:1.05rem;font-family:var(--sans);color:var(--muted)">hola@casabellota.mx (por confirmar)</div></div>
+        </div>
+      </div>
+      <div class="card rv">
+        <form id="resv" novalidate aria-describedby="resv-hint">
+          <!-- Honeypot antispam (punto 18): si un bot lo rellena, descartamos el envío -->
+          <div class="hp" aria-hidden="true"><label>No llenar este campo<input type="text" id="r-empresa" name="empresa" tabindex="-1" autocomplete="off"></label></div>
+          <label>Nombre
+            <input id="r-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required aria-required="true" maxlength="60">
+            <span class="field-err" id="e-nombre">Escribe tu nombre para la reserva.</span>
+          </label>
+          <div class="row">
+            <label>Fecha
+              <input id="r-fecha" name="fecha" type="date" required aria-required="true">
+              <span class="field-err" id="e-fecha">Elige una fecha de hoy en adelante.</span>
+            </label>
+            <label>Hora
+              <input id="r-hora" name="hora" type="time" value="20:30" required aria-required="true">
+              <span class="field-err" id="e-hora">Indica la hora de tu reserva.</span>
+            </label>
+          </div>
+          <div class="row">
+            <label>Personas
+              <select id="r-personas" name="personas">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+              </select>
+            </label>
+            <label>Teléfono <span style="color:var(--faint);font-weight:400">(opcional)</span>
+              <input id="r-tel" name="tel" type="tel" autocomplete="tel" placeholder="Para confirmarte" inputmode="tel" maxlength="20">
+              <span class="field-err" id="e-tel">Deja un teléfono con al menos 10 dígitos, o bórralo.</span>
+            </label>
+          </div>
+          <label>Ocasión o notas <textarea id="r-notas" name="notas" placeholder="Cumpleaños, alergias, mesa en la barra de jamón…" maxlength="400"></textarea></label>
+          <div class="form-foot">
+            <button class="btn" type="submit">Preparar reserva</button>
+            <span id="resv-hint" style="color:var(--muted); font-size:.82rem">Sin cuentas ni contraseñas.</span>
+          </div>
+        </form>
+        <div class="result" id="resv-result" aria-live="polite">
+          <strong>Tu reserva está lista para enviar</strong>
+          <pre id="resv-msg"></pre>
+          <a class="btn" id="resv-wa" href="#" target="_blank" rel="noopener">Abrir en WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISITA -->
+  <section id="visita">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Visítanos</span>
+        <h2 style="font-size:clamp(2.2rem,5.5vw,3.6rem); margin:.5em 0 .5em">Horario</h2>
+        <dl class="hours-grid tnum" id="hours"></dl>
+        <p class="muted" style="font-size:.84rem; margin-top:1rem">Horario según OpenTable — confirmar con el restaurante.</p>
+      </div>
+      <div class="rv">
+        <figure class="slot media wide framed" style="margin:0 0 1.5rem"><img src="fotos/mesa.webp" alt="Mesa servida en Casa Bellota con tabla de quesos, botanas y cóctel" loading="lazy" decoding="async"></figure>
+        <div class="info-list">
+          <div><div class="k">Dirección</div><div class="v" style="font-size:1.05rem;font-family:var(--sans);color:var(--muted)">Av. Roble 660, local 102, Col. Valle del Campestre,<br>San Pedro Garza García, N.L. · Parque Arboleda</div></div>
+          <div><div class="k">Métodos de pago</div><div class="v" style="font-size:1rem;font-family:var(--sans);color:var(--muted)">Visa · Mastercard · American Express · Efectivo · Valet <span style="font-size:.78rem;color:var(--faint)">(por confirmar)</span></div></div>
+          <div><div class="k">Reseñas</div><div class="v" style="font-size:1rem;font-family:var(--sans);color:var(--muted)">4.4★ en OpenTable · Comida 4.5 · Servicio 4.2 — <a href="https://www.opentable.com.mx/r/casa-bellota-arboleda-san-pedro-garza-garcia?ref=16420" target="_blank" rel="noopener">ver / reservar →</a></div></div>
+          <div><div class="k">Mapa</div><div class="v"><a href="https://www.google.com/maps/search/?api=1&query=Casa+Bellota+Av+Roble+660+San+Pedro+Garza+Garcia" target="_blank" rel="noopener">Abrir en Google Maps →</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="#top" aria-label="Casa Bellota — inicio">
+        <span class="mark">
+          <svg class="acorn" width="22" height="26" viewBox="0 0 24 28" aria-hidden="true">
+            <path d="M12 2.4c.9 1 .9 2.2.2 3.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M5.4 7.3c0-1.1 2.9-2.3 6.6-2.3s6.6 1.2 6.6 2.3c0 1.3-.9 2.4-2 2.4H7.4c-1.1 0-2-1.1-2-2.4Z" fill="currentColor" opacity=".55"/>
+            <path d="M6.6 10.3h10.8c0 5.2-2.6 11-5.4 11s-5.4-5.8-5.4-11Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="word">Casa Bellota<small>Jamón · Cocina española</small></span>
+      </a>
+      <nav class="foot-links" aria-label="Enlaces del pie">
+        <a href="#carta">Carta</a><a href="#barra">Cócteles</a><a href="#galeria">Galería</a>
+        <a href="#reservas">Reservar</a><a href="#visita">Cómo llegar</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="Enlaces legales">
+      <a href="privacidad.html">Aviso de Privacidad</a>
+      <a href="terminos.html">Términos y Condiciones</a>
+      <button type="button" class="linklike" id="cookie-prefs">Preferencias de cookies</button>
+    </nav>
+    <div class="fineprint">
+      <span class="proposal">Propuesta · no oficial</span>
+      <span>Mockup de presentación creado para Casa Bellota. Menú y fotografías propiedad de Casa Bellota. © <span id="year"></span>.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Aviso de cookies (punto 5) — se oculta tras la elección y se recuerda -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Usamos cookies propias para recordar tu reserva en curso y, solo si aceptas, analítica anónima para mejorar el sitio. <a href="privacidad.html">Más información</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn ghost" id="cookie-reject" type="button">Solo esenciales</button>
+    <button class="btn" id="cookie-accept" type="button">Aceptar todo</button>
+  </div>
+</div>
+
+<!-- Asistente / concierge (100% en el navegador, sin servidor ni claves) -->
+<button id="ask-fab" class="ask-fab" type="button" aria-haspopup="dialog" aria-controls="ask-panel" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 0 1-.9-3.8 8.5 8.5 0 0 1 8.5-8.5A8.38 8.38 0 0 1 21 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  <span>Asistente</span>
+</button>
+<section id="ask-panel" class="ask-panel" role="dialog" aria-label="Asistente de Casa Bellota" hidden>
+  <header class="ask-head">
+    <span class="ask-title"><span class="ask-dot"></span>Asistente · Casa Bellota</span>
+    <button id="ask-close" class="ask-close" type="button" aria-label="Cerrar asistente">✕</button>
+  </header>
+  <div id="ask-log" class="ask-log" role="log" aria-live="polite"></div>
+  <div id="ask-chips" class="ask-chips"></div>
+  <form id="ask-form" class="ask-form" autocomplete="off">
+    <input id="ask-input" name="pregunta" type="text" placeholder="Escribe tu pregunta…" aria-label="Escribe tu pregunta" autocomplete="off">
+    <button class="ask-send" type="submit" aria-label="Enviar">→</button>
+  </form>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  (function(){ var n=document.getElementById('nav'); var f=function(){ n.setAttribute('data-stuck', scrollY>12?'1':'0'); }; f(); addEventListener('scroll',f,{passive:true}); })();
+  /* Siempre iniciar arriba (refuerzo por si el visor intenta restaurar el scroll al final) */
+  (function(){ var toTop=function(){ if(location.hash) return; var h=document.documentElement, sb=h.style.scrollBehavior; h.style.scrollBehavior='auto'; window.scrollTo(0,0); h.style.scrollBehavior=sb; };
+    addEventListener('load',toTop); addEventListener('pageshow',function(e){ if(e.persisted) toTop(); }); })();
+  /* Scroll-spy: el menú marca la sección visible para orientar al visitante */
+  (function(){
+    var map={}, links=document.querySelectorAll('nav.links a[href^="#"]');
+    if(!links.length || !('IntersectionObserver' in window)) return;
+    links.forEach(function(a){ var id=a.getAttribute('href').slice(1); if(id) map[id]=a; });
+    var secs=Object.keys(map).map(function(id){ return document.getElementById(id); }).filter(Boolean);
+    if(!secs.length) return;
+    secs.sort(function(a,b){ return a.offsetTop-b.offsetTop; });
+    var vis={};
+    var paint=function(){
+      var best=null;
+      secs.forEach(function(s){ if(vis[s.id] && !best) best=s.id; });
+      links.forEach(function(a){ a.classList.remove('active'); a.removeAttribute('aria-current'); });
+      if(best){ map[best].classList.add('active'); map[best].setAttribute('aria-current','true'); }
+    };
+    var io=new IntersectionObserver(function(ents){
+      ents.forEach(function(en){ vis[en.target.id]=en.isIntersecting; });
+      paint();
+    }, {rootMargin:'-45% 0px -45% 0px', threshold:0});
+    secs.forEach(function(s){ io.observe(s); });
+  })();
+
+  // horario de ejemplo + estado en vivo
+  var SCHED={1:[13,23],2:[13,23],3:[13,23],4:[13,23],5:[13,23.75],6:[13,23.75],0:[14,21.5]};
+  var DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+  function fmt(h){ h=((h%24)+24)%24; var hh=Math.floor(h),mm=Math.round((h-hh)*60); return (hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm; }
+  (function(){
+    var dl=document.getElementById('hours'), order=[1,2,3,4,5,6,0], today=new Date().getDay();
+    order.forEach(function(d){ var r=SCHED[d],dt=document.createElement('dt'),dd=document.createElement('dd');
+      dt.textContent=DIAS[d]; dd.textContent=fmt(r[0])+' – '+fmt(r[1]);
+      if(d===today){dt.className='today';dd.className='today';} dl.appendChild(dt); dl.appendChild(dd); });
+    var now=new Date(), day=now.getDay(), h=now.getHours()+now.getMinutes()/60, r=SCHED[day], open=false, text='';
+    if(r&&h>=r[0]&&h<r[1]){ open=true; text='Abierto ahora · cierra '+fmt(r[1]); }
+    else{ var found=null,add=0; for(var i=0;i<8;i++){ var d2=(day+i)%7,rr=SCHED[d2]; if(rr){ if(i===0&&h<rr[0]){found=rr;add=0;break;} if(i>0){found=rr;add=i;break;} } }
+      text=found?('Cerrado · abre '+(add===0?'hoy':add===1?'mañana':DIAS[(day+add)%7])+' '+fmt(found[0])):'Cerrado'; }
+    var st=document.getElementById('status'); st.setAttribute('data-open',open?'1':'0'); document.getElementById('status-text').textContent=text;
+  })();
+
+  // reserva -> WhatsApp (sin servidor) + validación (17) + antispam (18)
+  (function(){
+    var WA='528131836213', f=document.getElementById('resv'), box=document.getElementById('resv-result');
+    var pre=document.getElementById('resv-msg'), wa=document.getElementById('resv-wa'), fecha=document.getElementById('r-fecha');
+    if(!f) return;
+    var t0=Date.now();                                   // marca de tiempo para el antispam
+    var t=new Date(); fecha.min=t.toISOString().slice(0,10); if(!fecha.value) fecha.value=fecha.min;
+    function g(id){ return (document.getElementById(id).value||'').trim(); }
+    function setErr(id,on){ var el=document.getElementById(id); if(!el) return; var lab=el.closest('label'); if(lab) lab.classList.toggle('invalid',!!on); el.setAttribute('aria-invalid',on?'true':'false'); }
+    // al escribir, se limpia el error de ese campo
+    ['r-nombre','r-fecha','r-hora','r-tel'].forEach(function(id){ var el=document.getElementById(id); if(el) el.addEventListener('input',function(){ setErr(id,false); }); });
+    f.addEventListener('submit',function(e){ e.preventDefault();
+      // Antispam: campo trampa relleno o envío casi instantáneo => se descarta en silencio
+      if((document.getElementById('r-empresa').value||'')!=='' || (Date.now()-t0)<600) return;
+      var nombre=g('r-nombre'), fe=g('r-fecha'), ho=g('r-hora'), pe=g('r-personas'), tel=g('r-tel'), no=g('r-notas');
+      var first=null, mark=function(id){ setErr(id,true); if(!first) first=id; };
+      if(nombre.length<2) mark('r-nombre');
+      if(!fe || fe<fecha.min) mark('r-fecha');
+      if(!ho) mark('r-hora');
+      if(tel && tel.replace(/\D/g,'').length<10) mark('r-tel');
+      if(first){ var b=document.getElementById(first); if(b) b.focus(); return; }
+      var feTxt=fe; try{ feTxt=new Date(fe+'T00:00').toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'}); }catch(_){}
+      var msg='Hola Casa Bellota 👋 Quiero reservar:\n• Nombre: '+nombre+'\n• Fecha: '+feTxt+'\n• Hora: '+ho+'\n• Personas: '+pe+'\n'+(tel?'• Teléfono: '+tel+'\n':'')+(no?'• Notas: '+no+'\n':'');
+      pre.textContent=msg; wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+      box.setAttribute('data-show','1'); box.scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+  })();
+
+  // galería: botones + flechas
+  (function(){
+    var g=document.getElementById('gal'); if(!g) return;
+    var step=function(){ var c=g.querySelector('.slot'); return c?c.getBoundingClientRect().width+18:360; };
+    document.getElementById('gal-prev').addEventListener('click',function(){ g.scrollBy({left:-step(),behavior:'smooth'}); });
+    document.getElementById('gal-next').addEventListener('click',function(){ g.scrollBy({left:step(),behavior:'smooth'}); });
+    g.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();g.scrollBy({left:step(),behavior:'smooth'});} if(e.key==='ArrowLeft'){e.preventDefault();g.scrollBy({left:-step(),behavior:'smooth'});} });
+  })();
+
+  // carta interactiva: filtros (accesible)
+  (function(){
+    var chips=[].slice.call(document.querySelectorAll('.filters .chip'));
+    if(!chips.length) return;
+    var cats=[].slice.call(document.querySelectorAll('#carta .menu-flow .menu-cat'));
+    chips.forEach(function(c){ c.addEventListener('click',function(){
+      var f=c.getAttribute('data-f');
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x===c?'true':'false'); });
+      cats.forEach(function(m){ var show=(f==='all'||m.getAttribute('data-cat')===f); m.hidden=!show; if(show) m.classList.add('in'); });
+      if(window.ScrollTrigger) ScrollTrigger.refresh();
+    }); });
+  })();
+
+  // reveals + parallax (GSAP si está; si no, respaldo vanilla) + tilt 3D en tarjetas
+  (function(){
+    var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var items=[].slice.call(document.querySelectorAll('.rv'));
+    var px=[].slice.call(document.querySelectorAll('[data-parallax]'));
+    var reveal=function(el){ el.classList.add('in'); };
+    if(RM){ items.forEach(reveal); return; }               // visible, sin movimiento
+    document.documentElement.classList.add('anim');         // estado inicial oculto (sólo con JS + motion)
+    var G=window.gsap, ST=window.ScrollTrigger;
+
+    if(G && ST){
+      G.registerPlugin(ST);
+      // Reveal escalonado por secciones (preset "scroll reveal" de la skill)
+      ST.batch('.rv', { start:'top 88%',
+        onEnter:function(els){ els.forEach(function(el,i){ setTimeout(function(){ reveal(el); }, i*90); }); } });
+      // Parallax suave con scrub sobre la imagen interior; escala para que nunca asome el borde
+      px.forEach(function(el){
+        var img=el.querySelector('img'); if(!img) return;
+        var amt=parseFloat(el.getAttribute('data-parallax'))||.1;
+        var range=amt*50, scale=1+(range/100)*2+0.05;
+        G.fromTo(img,{yPercent:-range,scale:scale},{yPercent:range,scale:scale,ease:'none',
+          scrollTrigger:{trigger:el.closest('section')||el, start:'top bottom', end:'bottom top', scrub:true}});
+      });
+      addEventListener('load',function(){ ST.refresh(); });
+      setTimeout(function(){ ST.refresh(); },400);
+    } else {
+      // Respaldo sin dependencias: IntersectionObserver + parallax por rAF
+      var vh0=innerHeight*1.1; items.forEach(function(el){ if(el.getBoundingClientRect().top<vh0) reveal(el); });
+      if('IntersectionObserver' in window){
+        var io=new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ reveal(x.target); io.unobserve(x.target); } }); }, {rootMargin:'0px 0px -6% 0px', threshold:.06});
+        items.forEach(function(el){ if(!el.classList.contains('in')) io.observe(el); });
+      } else items.forEach(reveal);
+      var ticking=false;
+      var upd=function(){ ticking=false; var vh=innerHeight;
+        px.forEach(function(el){ var r=el.getBoundingClientRect(); var amt=parseFloat(el.getAttribute('data-parallax'))||.2;
+          var off=((r.top+r.height/2)-vh/2)*-amt; el.style.transform='translate3d(0,'+off.toFixed(1)+'px,0)'; }); };
+      var onScroll=function(){ if(!ticking){ ticking=true; requestAnimationFrame(upd); } };
+      addEventListener('scroll',onScroll,{passive:true}); addEventListener('resize',onScroll,{passive:true}); upd();
+    }
+    // Seguridad: pase lo que pase, nada se queda oculto
+    setTimeout(function(){ items.forEach(reveal); }, 2600);
+
+    // Tilt 3D sutil en las tarjetas de platillos (sólo cursor fino; se apaga en táctil)
+    if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+      var tilt=function(el,max,lift){
+        var raf=null, rx=0, ry=0;
+        var sheen=document.createElement('span'); sheen.className='tilt-sheen'; el.appendChild(sheen);
+        var apply=function(){ raf=null; el.style.transform='perspective(950px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateY('+lift+'px)'; };
+        el.addEventListener('pointerenter',function(){ el.style.transition='transform .12s ease-out'; });
+        el.addEventListener('pointermove',function(e){
+          var r=el.getBoundingClientRect(), xx=(e.clientX-r.left)/r.width, yy=(e.clientY-r.top)/r.height;
+          ry=(xx-.5)*max*2; rx=-(yy-.5)*max*2;
+          sheen.style.setProperty('--mx',(xx*100).toFixed(1)+'%'); sheen.style.setProperty('--my',(yy*100).toFixed(1)+'%'); sheen.style.opacity='1';
+          if(!raf) raf=requestAnimationFrame(apply);
+        });
+        el.addEventListener('pointerleave',function(){ if(raf){cancelAnimationFrame(raf);raf=null;} el.style.transition='transform .55s cubic-bezier(.2,.7,.2,1)'; el.style.transform=''; sheen.style.opacity='0'; });
+      };
+      [].slice.call(document.querySelectorAll('.fcard')).forEach(function(el){ tilt(el,6,-6); });
+    }
+  })();
+
+  // asistente / concierge — responde al instante desde los datos de la página
+  (function(){
+    var fab=document.getElementById('ask-fab'), panel=document.getElementById('ask-panel'),
+        log=document.getElementById('ask-log'), chips=document.getElementById('ask-chips'),
+        form=document.getElementById('ask-form'), input=document.getElementById('ask-input'),
+        closeBtn=document.getElementById('ask-close');
+    if(!fab||!panel) return;
+    var WA='528131836213';
+    var MAPS='https://www.google.com/maps/search/?api=1&query=Casa+Bellota+Av+Roble+660+San+Pedro+Garza+Garcia';
+    var opened=false;
+    function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+    function has(q){ for(var i=1;i<arguments.length;i++){ if(q.indexOf(arguments[i])>=0) return true; } return false; }
+    function estado(){
+      var now=new Date(), day=now.getDay(), h=now.getHours()+now.getMinutes()/60, r=SCHED[day];
+      if(r&&h>=r[0]&&h<r[1]) return 'Ahora mismo estamos abiertos (cerramos a las '+fmt(r[1])+'). ';
+      for(var i=0;i<8;i++){ var d2=(day+i)%7, rr=SCHED[d2]; if(rr){ if(i===0&&h<rr[0]) return 'Hoy abrimos a las '+fmt(rr[0])+'. '; if(i>0) return 'Ahora estamos cerrados; abrimos '+(i===1?'mañana':DIAS[d2])+' a las '+fmt(rr[0])+'. '; } }
+      return '';
+    }
+    function respond(raw){
+      var q=norm(raw);
+      if(!q) return {text:'¿En qué te ayudo? Horario, reservas, cómo llegar, la carta, cócteles, métodos de pago o contacto.'};
+      if(has(q,'hola','buenas','buenos dia','que tal','hey','ola ')) return {text:'¡Hola! Soy el asistente de Casa Bellota 🌰 ¿Te ayudo con una reserva, el horario, la carta o cómo llegar?'};
+      if(has(q,'horario','abiert','abre','abren','cierr','que hora','open')) return {text:estado()+'Horario: Lun–Jue 13:00–23:00, Vie–Sáb 13:00–23:45, Dom 14:00–21:30 (confirmar con el restaurante).'};
+      if(has(q,'reserv','apartar','mesa','booking')) return {text:'¡Con gusto! Llena tus datos y te preparo el mensaje de WhatsApp para reservar en segundos.', link:{label:'Ir a reservar', href:'#reservas'}};
+      if(has(q,'valet','estaciona','parking','coche','carro','donde dejo')) return {text:'Hay valet / estacionamiento en Parque Arboleda (por confirmar con el restaurante).'};
+      if(has(q,'direccion','donde esta','donde estan','ubica','llegar','como llego','mapa','queda','zona')) return {text:'Estamos en Av. Roble 660, local 102, Col. Valle del Campestre, San Pedro Garza García, N.L. (Parque Arboleda).', link:{label:'Abrir en Google Maps', href:MAPS, ext:true}};
+      if(has(q,'pago','pagar','tarjeta','efectivo','amex','visa','master')) return {text:'Aceptamos Visa, Mastercard, American Express y efectivo (por confirmar con el restaurante).'};
+      if(has(q,'jamon','bellota','iberico')) return {text:'Nuestra joya: jamón ibérico de bellota cortado a cuchillo (80 g $1,049 · 40 g $589). También Gran Reserva, de Campo y surtidos con queso.', link:{label:'Ver la carta', href:'#carta'}};
+      if(has(q,'paella')) return {text:'La Paella Valenciana ($489) lleva camarones, mejillones, calamar y chorizo. Familiar para 3 $1,119.', link:{label:'Ver la carta', href:'#carta'}};
+      if(has(q,'postre','dulce','pay ','catalana')) return {text:'De postre: Pay Vasco, Pay de plátano con cajeta y nuez, y Crema Catalana.', link:{label:'Ver la carta', href:'#carta'}};
+      if(has(q,'coctel','cocktail','trago','bebida','barra','copa','vino','spritz','margarita','mezcal')) return {text:'Tenemos +20 cócteles de autor: Aperol Spritz, Negroni, Espresso Martini, Mezcalina, Pisco Sour y más; también clericot y sangría por jarra.', link:{label:'Ver los cócteles', href:'#barra'}};
+      if(has(q,'menu','carta','comer','plato','recomien','especial','sugerenc','que tienen','que hay')) return {text:'Te recomiendo: Jamón de Bellota, Paella Valenciana, Pulpo Cantábrico a la brasa y la Fideuá de la casa.', link:{label:'Ver la carta', href:'#carta'}};
+      if(has(q,'precio','caro','rango','cuanto','costo')) return {text:'Es cocina de gama alta ($$$$). Platos fuertes ~$349–$1,499 y cócteles ~$169–$219.'};
+      if(has(q,'telefono','whatsapp','numero','llamar','contacto')) return {text:'WhatsApp / teléfono: +52 81 3183 6213 (por confirmar).', link:{label:'Escribir por WhatsApp', href:'https://wa.me/'+WA, ext:true}};
+      if(has(q,'instagram','redes','insta','facebook')) return {text:'Síguenos en Instagram: @casabellota.mx', link:{label:'Abrir Instagram', href:'https://instagram.com/casabellota.mx', ext:true}};
+      if(has(q,'resena','calificacion','opinion','estrella','rating','opentable')) return {text:'Tenemos 4.4★ en OpenTable con 114 reseñas (Comida 4.5 · Servicio 4.2).'};
+      if(has(q,'promo','musica','evento','sabado','viernes')) return {text:'Los sábados de 13 a 18 h hay promo de spritz y los viernes música en vivo (por confirmar).'};
+      if(has(q,'gracias','genial','perfecto','excelente')) return {text:'¡Con gusto! ¿Algo más en lo que te ayude?'};
+      return {text:'Mmm, no estoy seguro de eso 🤔. Puedo ayudarte con: horario, reservas, cómo llegar, la carta, cócteles, métodos de pago o contacto.'};
+    }
+    function add(text, who, link){
+      var b=document.createElement('div'); b.className='ask-msg '+(who||'bot'); b.appendChild(document.createTextNode(text));
+      if(link){ var a=document.createElement('a'); a.className='lnk'; a.textContent=link.label; a.href=link.href;
+        if(link.ext){ a.target='_blank'; a.rel='noopener'; } else { a.addEventListener('click', function(){ cerrar(); }); }
+        b.appendChild(document.createElement('br')); b.appendChild(a); }
+      log.appendChild(b); log.scrollTop=log.scrollHeight;
+    }
+    function handle(text){ text=(text||'').trim(); if(!text) return; add(text,'me'); var r=respond(text); setTimeout(function(){ add(r.text,'bot',r.link); },160); }
+    ['Horario','Reservar','Cómo llegar','La carta','Cócteles','Pagos'].forEach(function(t){
+      var b=document.createElement('button'); b.type='button'; b.className='ask-chip'; b.textContent=t; b.addEventListener('click',function(){ handle(t); }); chips.appendChild(b);
+    });
+    function abrir(){ panel.hidden=false; fab.setAttribute('aria-expanded','true'); if(!opened){ opened=true; add('¡Hola! Soy el asistente de Casa Bellota 🌰 ¿Te ayudo con el horario, una reserva, la carta o cómo llegar?','bot'); } setTimeout(function(){ input.focus(); },40); }
+    function cerrar(){ panel.hidden=true; fab.setAttribute('aria-expanded','false'); fab.focus(); }
+    fab.addEventListener('click', function(){ panel.hidden?abrir():cerrar(); });
+    closeBtn.addEventListener('click', cerrar);
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !panel.hidden) cerrar(); });
+    form.addEventListener('submit', function(e){ e.preventDefault(); handle(input.value); input.value=''; });
+  })();
+</script>
+
+<script>
+  /* Platillos en órbita — carrusel 3D autónomo. Usa GSAP si está cargado; si no, cambia al instante. */
+  (function(){
+    var mount=document.getElementById('orb'); if(!mount) return;
+    var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var G=window.gsap, SWING=42;
+    var H1='inset(0 0 0 100%)', H2='inset(0 100% 0 0)', SHOW='inset(0 0 0 0)';
+    var A={wine:'#7b2d3a',gold:'#9a7024',olive:'#5e6b32',terra:'#b25f3a',rose:'#8f4f59',amber:'#b0832a'};
+    var B={wine:'#ecdcdd',gold:'#efe3c7',olive:'#e6e8d0',terra:'#f1ded0',rose:'#efdce0',amber:'#f2e5ca'};
+    var D=[
+      {cat:'Jamonería · a cuchillo', t1:'Ibérico', t2:'de Bellota', img:'fotos/jamon.webp', price:'$1,049', badge:'A cuchillo', tone:'wine',
+       desc:'Nuestra joya: jamón ibérico de bellota cortado a cuchillo frente a ti. 80 g — también en 40 g por $589.', ingr:['Ibérico de bellota','Pan de cristal','Aceite de oliva']},
+      {cat:'Arroces · para compartir', t1:'Paella', t2:'Valenciana', img:'fotos/paella.webp', price:'$489', badge:'Compartir', tone:'gold',
+       desc:'Camarones enteros, mejillones frescos, calamar y chorizo español. Familiar para 3 por $1,119.', ingr:['Arroz bomba','Camarón','Mejillón','Chorizo']},
+      {cat:'De la brasa · imperdible', t1:'Pulpo', t2:'Cantábrico', img:'fotos/pulpo.webp', price:'$395', badge:'Imperdible', tone:'terra',
+       desc:'A la brasa, con pimentón y un punto cítrico. El imperdible de la casa.', ingr:['Pulpo','Pimentón','Aceite de oliva','Limón']},
+      {cat:'Arroces · imperdible', t1:'Fideuá', t2:'de la Casa', img:'fotos/fideua.webp', price:'$349', badge:'Imperdible', tone:'amber',
+       desc:'Fideos cambray con camarones y pulpo, cocidos en caldo de robalo. Familiar por $799.', ingr:['Fideo cambray','Camarón','Pulpo','Caldo de robalo']},
+      {cat:'Tapas · clásico', t1:'Tortilla', t2:'Española', img:'fotos/tortilla.webp', price:'$249', badge:'Clásico', tone:'olive',
+       desc:'La de siempre, cremosa por dentro y con un toque de sobrasada.', ingr:['Huevo','Papa','Cebolla','Sobrasada']},
+      {cat:'Postres · final dulce', t1:'Pay', t2:'Vasco', img:'fotos/payvasco.webp', price:'$249', badge:'Dulce', tone:'rose',
+       desc:'Tarta de queso cremosa, dorada al horno. El final perfecto.', ingr:['Queso','Crema','Huevo','Vainilla']}
+    ];
+    var n=D.length;
+
+    mount.innerHTML =
+      '<div class="orb-head">'+
+        '<div><span class="eyebrow">La mesa</span><h2>Platillos en su mejor ángulo</h2></div>'+
+        '<div class="orb-nav"><button class="orb-arrow" type="button" data-dir="-1" aria-label="Platillo anterior">\u2039</button><button class="orb-arrow" type="button" data-dir="1" aria-label="Platillo siguiente">\u203A</button></div>'+
+      '</div>'+
+      '<div class="orb-stage">'+
+        '<div class="orb-scene">'+
+          '<div class="orb-halo"></div>'+
+          '<svg class="orb-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><path class="orb-arcpath" d="M5.8 33.9 A47 47 0 0 1 94.2 33.9"/></svg>'+
+          '<div class="orb-plates"></div>'+
+          '<ol class="orb-pager" role="tablist" aria-label="Elegir platillo"></ol>'+
+        '</div>'+
+        '<div class="orb-info">'+
+          '<p class="orb-eyebrow" aria-hidden="true"></p>'+
+          '<h3 class="orb-title"><span class="t1"></span><span class="t2"></span></h3>'+
+          '<div class="orb-card">'+
+            '<div class="orb-badgerow"><span class="orb-badge"></span><span class="orb-price tnum"></span></div>'+
+            '<div class="orb-tabs" role="tablist" aria-label="Detalle del platillo"><button class="orb-tab" type="button" role="tab" data-tab="desc" aria-selected="true">El platillo</button><button class="orb-tab" type="button" role="tab" data-tab="ingr" aria-selected="false">Ingredientes</button></div>'+
+            '<div class="orb-bodies"><p class="orb-body orb-desc" data-body="desc"></p><ul class="orb-body orb-ingr" data-body="ingr" hidden></ul></div>'+
+            '<div class="orb-cta"><a class="btn" href="#reservas">Reservar mesa</a><a class="btn ghost" href="#carta">Ver la carta</a></div>'+
+          '</div>'+
+        '</div>'+
+      '</div>'+
+      '<div class="orb-strip" role="tablist" aria-label="Platillos"></div>'+
+      '<p class="orb-sr" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>';
+
+    var platesWrap=mount.querySelector('.orb-plates'),
+        pager=mount.querySelector('.orb-pager'),
+        strip=mount.querySelector('.orb-strip'),
+        eyebrow=mount.querySelector('.orb-eyebrow'),
+        t1=mount.querySelector('.orb-title .t1'),
+        t2=mount.querySelector('.orb-title .t2'),
+        card=mount.querySelector('.orb-card'),
+        price=mount.querySelector('.orb-price'),
+        badge=mount.querySelector('.orb-badge'),
+        descEl=mount.querySelector('.orb-desc'),
+        ingrEl=mount.querySelector('.orb-ingr'),
+        ring=mount.querySelector('.orb-ring'),
+        sr=mount.querySelector('.orb-sr'),
+        scene=mount.querySelector('.orb-scene');
+
+    var plate=[], dots=[], thumbs=[];
+    D.forEach(function(d,i){
+      var p=document.createElement('div'); p.className='orb-plate';
+      var im=document.createElement('img'); im.src=d.img; im.alt=d.t1+' '+d.t2; im.loading='lazy'; im.decoding='async';
+      p.appendChild(im); platesWrap.appendChild(p); plate.push(p);
+      var li=document.createElement('li');
+      var dot=document.createElement('button'); dot.type='button'; dot.className='orb-dot'; dot.setAttribute('role','tab'); dot.setAttribute('aria-label',d.t1+' '+d.t2);
+      dot.addEventListener('click',function(){ go(i); }); li.appendChild(dot); pager.appendChild(li); dots.push(dot);
+      var th=document.createElement('button'); th.type='button'; th.className='orb-thumb'; th.setAttribute('role','tab'); th.setAttribute('aria-label',d.t1+' '+d.t2);
+      var tim=document.createElement('img'); tim.src=d.img; tim.alt=''; tim.loading='lazy'; th.appendChild(tim);
+      th.addEventListener('click',function(){ go(i); }); strip.appendChild(th); thumbs.push(th);
+    });
+
+    var tabs=[].slice.call(mount.querySelectorAll('.orb-tab'));
+    function setTab(w){ tabs.forEach(function(t){ t.setAttribute('aria-selected', t.getAttribute('data-tab')===w?'true':'false'); }); descEl.hidden=w!=='desc'; ingrEl.hidden=w!=='ingr'; }
+    tabs.forEach(function(t){ t.addEventListener('click',function(){ setTab(t.getAttribute('data-tab')); }); });
+
+    function fill(i){ var d=D[i];
+      eyebrow.textContent=d.cat; t1.textContent=d.t1; t2.textContent=d.t2;
+      price.textContent=d.price; badge.textContent=d.badge; descEl.textContent=d.desc;
+      ingrEl.innerHTML=''; d.ingr.forEach(function(x){ var li=document.createElement('li'); li.textContent=x; ingrEl.appendChild(li); });
+      mount.style.setProperty('--orb-accent',A[d.tone]); mount.style.setProperty('--orb-band',B[d.tone]);
+      dots.forEach(function(x,k){ x.setAttribute('aria-current',k===i?'true':'false'); });
+      thumbs.forEach(function(x,k){ x.setAttribute('aria-current',k===i?'true':'false'); });
+      sr.textContent='Platillo '+(i+1)+' de '+n+': '+d.t1+' '+d.t2+' \u2014 '+d.price;
+    }
+
+    var cur=0, tl=null;
+    function swap(from,to,dir){
+      var a=plate[from], b=plate[to];
+      if(RM||!G){ if(a){ a.style.visibility='hidden'; a.style.transform=''; } b.style.visibility='visible'; b.style.transform=''; fill(to); return; }
+      if(tl) tl.kill();
+      tl=G.timeline({onComplete:function(){ tl=null; }});
+      tl.set(b,{visibility:'visible',opacity:0,rotation:-SWING*dir},0)
+        .to(a,{rotation:SWING*dir,opacity:0,duration:.55,ease:'power2.in'},0)
+        .set(a,{visibility:'hidden',opacity:1,rotation:0},0.56)
+        .to(b,{rotation:0,opacity:1,duration:.9,ease:'power3.out'},0.25);
+      tl.to(t1,{clipPath:H1,duration:.4,ease:'power2.in'},0)
+        .to(t2,{clipPath:H2,duration:.4,ease:'power2.in'},0.05)
+        .to([eyebrow,card],{autoAlpha:0,y:-7,duration:.3,ease:'power1.in'},0)
+        .add(function(){ fill(to); },0.42)
+        .set(t1,{clipPath:H1},0.42).set(t2,{clipPath:H2},0.42).set([eyebrow,card],{y:9},0.42)
+        .to([eyebrow,card],{autoAlpha:1,y:0,duration:.5,ease:'power2.out'},0.46)
+        .to(t1,{clipPath:SHOW,duration:.6,ease:'power3.out'},0.5)
+        .to(t2,{clipPath:SHOW,duration:.62,ease:'power3.out'},0.56);
+      if(ring) G.fromTo(ring,{rotation:-6*dir},{rotation:0,duration:1.1,ease:'power2.out'});
+    }
+    function go(to,dir){ to=((to%n)+n)%n; if(to===cur) return; if(dir==null){ var fwd=((to-cur)%n+n)%n; dir=fwd<=n-fwd?1:-1; } var from=cur; cur=to; swap(from,to,dir); kick(); }
+
+    fill(0);
+    plate.forEach(function(p,i){ p.style.visibility=i===0?'visible':'hidden'; });
+    if(G){ G.set(t1,{clipPath:SHOW}); G.set(t2,{clipPath:SHOW}); }
+
+    [].slice.call(mount.querySelectorAll('.orb-arrow')).forEach(function(b){ b.addEventListener('click',function(){ var d=parseInt(b.getAttribute('data-dir'),10)||1; go(cur+d,d); }); });
+    mount.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){ e.preventDefault(); go(cur+1,1); } else if(e.key==='ArrowLeft'){ e.preventDefault(); go(cur-1,-1); } });
+    var sx=null,sy=null;
+    scene.addEventListener('pointerdown',function(e){ sx=e.clientX; sy=e.clientY; });
+    scene.addEventListener('pointerup',function(e){ if(sx==null) return; var dx=e.clientX-sx, dy=e.clientY-sy; sx=null; if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3) go(cur+(dx<0?1:-1), dx<0?1:-1); });
+    scene.addEventListener('pointercancel',function(){ sx=null; });
+
+    var timer=null, hold=false, vis=false;
+    function tick(){ if(!hold&&vis&&!document.hidden) go(cur+1,1); }
+    function play(){ if(RM||timer) return; timer=setInterval(tick,5200); }
+    function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+    function kick(){ stop(); if(vis) play(); }
+    mount.addEventListener('pointerenter',function(){ hold=true; });
+    mount.addEventListener('pointerleave',function(){ hold=false; });
+    mount.addEventListener('focusin',function(){ hold=true; });
+    mount.addEventListener('focusout',function(){ hold=false; });
+    document.addEventListener('visibilitychange',function(){ if(!document.hidden&&vis) play(); });
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ vis=e.isIntersecting; if(vis) play(); else stop(); }); },{threshold:.3}).observe(mount);
+    } else { vis=true; play(); }
+  })();
+</script>
+
+<!-- Puntos 4 (HTTPS), 5 (cookies), 19 (analítica con consentimiento), 21 (modo oscuro) -->
+<script>
+  (function(){
+    // 4 · Forzar HTTPS en el dominio real (en local / vista previa no hace nada)
+    try{ var hn=location.hostname; if(location.protocol==='http:' && hn!=='localhost' && hn!=='127.0.0.1' && !/^\d+\.\d+\.\d+\.\d+$/.test(hn)){ location.replace(location.href.replace(/^http:/,'https:')); return; } }catch(e){}
+
+    // 21 · Modo claro/oscuro (el tema inicial ya se fijó en <head> para evitar parpadeo)
+    var root=document.documentElement, btn=document.getElementById('theme-toggle');
+    function syncBtn(){ var d=root.getAttribute('data-theme')==='dark'; if(btn){ btn.setAttribute('aria-label', d?'Cambiar a modo claro':'Cambiar a modo oscuro'); btn.setAttribute('aria-pressed', d?'true':'false'); } }
+    syncBtn();
+    if(btn) btn.addEventListener('click', function(){ var d=root.getAttribute('data-theme')==='dark'?'light':'dark'; root.setAttribute('data-theme', d); try{ localStorage.setItem('cb-theme', d); }catch(e){} syncBtn(); });
+
+    // 19 · Analítica — se carga SOLO si la persona acepta. Pon tu ID real al publicar.
+    var ANALYTICS_ID='';   // ej. 'G-XXXXXXXXXX' (Google Analytics 4); vacío = desactivada
+    var loaded=false;
+    function loadAnalytics(){
+      if(loaded || !ANALYTICS_ID) return; loaded=true;
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(ANALYTICS_ID); document.head.appendChild(s);
+      window.dataLayer=window.dataLayer||[]; function gtag(){ dataLayer.push(arguments); } window.gtag=gtag;
+      gtag('js', new Date()); gtag('config', ANALYTICS_ID, { anonymize_ip:true });
+    }
+
+    // 5 · Aviso de cookies (recuerda la elección)
+    var banner=document.getElementById('cookie-banner');
+    function consent(){ try{ return localStorage.getItem('cb-consent'); }catch(e){ return null; } }
+    function show(){ if(banner) banner.hidden=false; }
+    function hide(){ if(banner) banner.hidden=true; }
+    function set(v){ try{ localStorage.setItem('cb-consent', v); }catch(e){} hide(); if(v==='all') loadAnalytics(); }
+    if(consent()==='all') loadAnalytics();
+    else if(!consent()) setTimeout(show, 900);
+    var a=document.getElementById('cookie-accept'), r=document.getElementById('cookie-reject'), p=document.getElementById('cookie-prefs');
+    if(a) a.addEventListener('click', function(){ set('all'); });
+    if(r) r.addEventListener('click', function(){ set('essential'); });
+    if(p) p.addEventListener('click', function(){ show(); });
+  })();
+</script>
+
+<!-- Conserva lo que el visitante escribió al republicar la página -->
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
